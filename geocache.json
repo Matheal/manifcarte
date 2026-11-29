@@ -147,6 +147,10 @@
 43.94916,
 4.818
 ],
+"Aéroport d'Orly|Orly": [
+48.73157,
+2.37352
+],
 "Aéroport de Nice Côte d'Azur|Nice": [
 43.65982,
 7.21375
@@ -155,6 +159,8 @@
 43.66242,
 7.20163
 ],
+"Aéroport de Roissy-Charles-de-Gaulle|Tremblay-en-France": null,
+"Aéroports de Paris|Paris": null,
 "BFMTV|Paris": null,
 "Barachois|Saint-Denis": [
 -20.87448,
@@ -2577,6 +2583,7 @@
 44.84146,
 -0.57038
 ],
+"Place de la Bourse|Mulhouse": null,
 "Place de la Comédie|Lyon": [
 45.7677,
 4.83604
@@ -2654,6 +2661,10 @@
 "Place de la République|Rennes": [
 48.11002,
 -1.67918
+],
+"Place de la République|Strasbourg": [
+48.58775,
+7.75316
 ],
 "Place de la Résistance|Quimper": [
 47.99365,
@@ -4816,6 +4827,10 @@
 47.47514,
 -0.56162
 ],
+"la Plaine|Marseille": [
+43.29509,
+5.38656
+],
 "la Rotonde|Aix-en-Provence": [
 43.52629,
 5.44542
@@ -4843,6 +4858,10 @@
 "lycee Jeanne-d'Arc|Nancy": [
 48.69269,
 6.18609
+],
+"lycee Malherbe|Caen": [
+49.17512,
+-0.3724
 ],
 "lycee Millet|Cherbourg-en-Cotentin": [
 49.63978,
@@ -6568,6 +6587,10 @@
 50.6313,
 3.06097
 ],
+"place de la République|Limoges": [
+45.83193,
+1.26019
+],
 "place de la République|Mamoudzou": [
 -12.77733,
 45.2333
@@ -6787,6 +6810,7 @@
 47.26756,
 -2.35038
 ],
+"plateforme logistique Lidl|Beaucaire": null,
 "pont Arago|Perpignan": [
 42.7027,
 2.88528
