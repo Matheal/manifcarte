@@ -2182,6 +2182,7 @@
 2.39119
 ],
 "Marches du Corum - côté esplanade|Montpellier": null,
+"Marché de Noël|Nice": null,
 "Marché de Noël|Toulouse": null,
 "Marché des États-unis|Lyon": [
 45.72999,
@@ -2257,6 +2258,7 @@
 44.83114,
 -0.6568
 ],
+"Métro Jean-Jaures|Toulouse": null,
 "Métro Jean-Jaurès|Toulouse": null,
 "Nanterre-Université|Nanterre": [
 48.90105,
@@ -2312,6 +2314,10 @@
 "Orléans|Orléans": [
 47.90273,
 1.90861
+],
+"Ouest lyonnais|Lyon": [
+45.75619,
+4.78969
 ],
 "PSA Aulnay|Aulnay-sous-Bois": [
 48.94992,
@@ -2469,6 +2475,10 @@
 "Place Jean Jaurès|Montpellier": [
 43.60985,
 3.87782
+],
+"Place Jean Jaurès|Saint-Gaudens": [
+43.10778,
+0.72479
 ],
 "Place Jean Jaurès|Tours": [
 47.38955,
@@ -3112,6 +3122,10 @@
 48.8491,
 2.34531
 ],
+"Sous Prefecture|Muret": [
+43.45996,
+1.32607
+],
 "Sous-Préfecture|Trappes": null,
 "Sous-préfecture|Draguignan": [
 43.53847,
@@ -3539,6 +3553,10 @@
 45.56564,
 5.93377
 ],
+"avenue Pasteur|Angers": [
+47.47732,
+-0.53133
+],
 "avenue d'Annecy|Chambéry": [
 45.58896,
 5.91777
@@ -3759,6 +3777,7 @@
 2.35621
 ],
 "centre de régulation des appels du SAMU|Saint-Brieuc": null,
+"centre gériatrique Maillol du CHU de Poitiers|Poitiers": null,
 "centre historique|Avignon": [
 43.95197,
 4.80738
@@ -4152,6 +4171,10 @@
 2.41483
 ],
 "commissariat du 5e arrondissement, 4 rue de la Montagne St-Geneviève|Paris": null,
+"commissariat du Mans|Le Mans": [
+47.97216,
+0.15377
+],
 "commissariat|Angers": [
 47.48571,
 -0.52306
@@ -4184,6 +4207,10 @@
 51.01293,
 2.30648
 ],
+"commissariat|Foix": [
+42.96284,
+1.60417
+],
 "commissariat|Lannion": [
 48.73142,
 -3.45163
@@ -4197,9 +4224,17 @@
 46.32445,
 -0.46464
 ],
+"commissariat|Pamiers": [
+43.11497,
+1.61464
+],
 "commissariat|Paris": [
 48.88086,
 2.36629
+],
+"commissariat|Perpignan": [
+42.69977,
+2.88302
 ],
 "commissariat|Roubaix": [
 50.69009,
@@ -4228,6 +4263,7 @@
 43.60895,
 3.86706
 ],
+"cours Gustave-Rivet|Grenoble": null,
 "cours Guynemer|Compiègne": [
 49.41979,
 2.82432
@@ -4344,6 +4380,7 @@
 "devant la préfecture|Sarcelles": null,
 "devant la préfecture|Épinal": null,
 "devant la sous-préfecture|Vendôme": null,
+"devant la statue de Louise Michel|Paris": null,
 "devant le Sénat|Paris": null,
 "devant le commissariat|Dijon": null,
 "devant le conseil départemental|Niort": null,
@@ -4579,6 +4616,10 @@
 "gare|Tours": [
 47.38982,
 0.69438
+],
+"gendarmerie|Angers": [
+47.53552,
+-0.61938
 ],
 "giratoire de Lanester|Lanester": [
 47.75973,
@@ -4883,6 +4924,7 @@
 "lycée Bertran de Born|Périgueux": null,
 "lycée Bertran-de-Born|Périgueux": null,
 "lycée Bertran|Périgueux": null,
+"lycée Bertène Juminer|Saint-Laurent-du-Maroni": null,
 "lycée Bichat|Lunéville": [
 48.59679,
 6.50905
