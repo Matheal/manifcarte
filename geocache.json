@@ -455,6 +455,7 @@
 47.24924,
 -1.54788
 ],
+"Centrale nucléaire de Gravelines|Gravelines": null,
 "CentraleSupélec|Gif-sur-Yvette": [
 48.71034,
 2.16765
@@ -725,6 +726,10 @@
 "Cours Guynemer|Compiègne": [
 49.42239,
 2.82978
+],
+"Cours Honoré-Cresp|Grasse": [
+43.65705,
+6.92047
 ],
 "Cours Lafayette|Toulon": [
 43.12095,
@@ -1473,6 +1478,7 @@
 5.61789
 ],
 "Lyc&&e Jean-Monnet|Montpellier": null,
+"Lyc&eacute;e Joffre|Montpellier": null,
 "Lycée Albert-Camus|Firminy": [
 45.38834,
 4.28148
@@ -1926,6 +1932,7 @@
 48.79316,
 2.38786
 ],
+"Mail Sud|Voiron": null,
 "Mairie d'Angers|Angers": [
 47.47121,
 -0.5483
@@ -2188,6 +2195,7 @@
 2.39119
 ],
 "Marches du Corum - côté esplanade|Montpellier": null,
+"Marché de Noël|Montpellier": null,
 "Marché de Noël|Nice": null,
 "Marché de Noël|Toulouse": null,
 "Marché des États-unis|Lyon": [
@@ -2336,6 +2344,10 @@
 "Palais de Justice|Le Havre": [
 49.49261,
 0.11794
+],
+"Palais de Justice|Marseille": [
+43.29133,
+5.37491
 ],
 "Palais de Justice|Périgueux": [
 45.18657,
@@ -2911,6 +2923,10 @@
 49.44627,
 1.08232
 ],
+"Préfecture|Saint-Lô": [
+49.11614,
+-1.09671
+],
 "Péage d'Orléans|Orléans": null,
 "Pôle associatif Polyblosne, 1 boulevard de Yougoslavie|Rennes": null,
 "Pôle juridique et judiciaire|Bordeaux": null,
@@ -3483,6 +3499,7 @@
 7.68921
 ],
 "accueil de jour de l'hôpital de Douai|Douai": null,
+"aeroports de Paris|Paris": null,
 "agence Néosoft|Limoges": null,
 "allée Salengro|Clermont-l'Hérault": null,
 "allées Jean Jaures|Toulouse": [
@@ -4310,6 +4327,7 @@
 47.90106,
 1.90284
 ],
+"decheteries de Tourlaville et d'Octeville|Cherbourg-en-Cotentin": null,
 "devant Barthou|Pau": null,
 "devant des mairies|Saint-Brieuc": null,
 "devant l'hotel de ville|Allonnes": null,
@@ -4412,6 +4430,7 @@
 -2.74884
 ],
 "du cinéma REX au pont Michel|Paris": null,
+"déchèteries|Cherbourg-en-Cotentin": null,
 "dépôt de bus des Lilas|Les Lilas": null,
 "dépôt de bus|Vitry-sur-Seine": null,
 "dépôt de la RATP|Les Lilas": null,
@@ -4619,6 +4638,10 @@
 "gare|Mulhouse": [
 47.7506,
 7.29401
+],
+"gare|Paris": [
+48.8279,
+2.37288
 ],
 "gare|Saint-Nazaire": [
 47.28664,
@@ -5665,6 +5688,10 @@
 48.79344,
 2.32514
 ],
+"lycée de Caen|Caen": [
+49.17512,
+-0.3724
+],
 "lycée de Cornouaille|Quimper": [
 47.99343,
 -4.11315
@@ -5734,6 +5761,10 @@
 "lycées|Le Mans": null,
 "lycées|Strasbourg": null,
 "lycées|Toulouse": null,
+"lycée|Caen": [
+49.17512,
+-0.3724
+],
 "lycée|Gennevilliers": [
 48.92146,
 2.3042
@@ -5917,6 +5948,7 @@
 45.77931,
 3.08336
 ],
+"marché de Noël|Strasbourg": null,
 "marge du centre-ville|Laval": null,
 "ministère de l'Intérieur|Paris": [
 48.87197,
@@ -6914,6 +6946,10 @@
 43.68599,
 7.23748
 ],
+"promenade des Cours|Poitiers": [
+46.57348,
+0.34162
+],
 "près du Corum|Montpellier": null,
 "près du rond-point de Poitiers Sud|Poitiers": null,
 "préfecture d'Agen|Agen": null,
@@ -7434,6 +7470,7 @@
 ],
 "tribunal de Périgueux|Périgueux": null,
 "tribunal et gendarmerie|Niort": null,
+"tribunal judiciaire|Chalon-sur-Saône": null,
 "tribunal judiciaire|Grenoble": [
 45.19193,
 5.71135
@@ -7541,6 +7578,10 @@
 "université|Avignon": [
 43.94954,
 4.8193
+],
+"université|Bordeaux": [
+44.7979,
+-0.61727
 ],
 "université|La Rochelle": [
 46.13869,
