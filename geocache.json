@@ -755,6 +755,10 @@
 45.98325,
 4.74399
 ],
+"Césure, 13 rue Santeuil|Paris": [
+48.83982,
+2.35396
+],
 "DSDEN 73|Chambéry": [
 45.56369,
 5.91727
@@ -984,6 +988,7 @@
 45.04017,
 3.90617
 ],
+"Gymnase occupé, 21-23 rue Watt 75013 Paris|Paris": null,
 "HEAR|Strasbourg": [
 48.58245,
 7.75905
@@ -1678,6 +1683,7 @@
 48.80224,
 2.3999
 ],
+"Lycée Jean Monnet et Clémenceau|Montpellier": null,
 "Lycée Jean Monnet|Montpellier": [
 43.62424,
 3.83483
@@ -2360,6 +2366,10 @@
 "Palais de justice|Chambéry": [
 45.56862,
 5.91887
+],
+"Palais de justice|Toulon": [
+43.1258,
+5.925
 ],
 "Palais de la Mutualité|Lyon": [
 45.75679,
@@ -4239,6 +4249,10 @@
 42.96284,
 1.60417
 ],
+"commissariat|La Rochelle": [
+46.16911,
+-1.14673
+],
 "commissariat|Lannion": [
 48.73142,
 -3.45163
@@ -5584,6 +5598,7 @@
 48.89315,
 2.41039
 ],
+"lycée Sonia-Francius|Kourou": null,
 "lycée Sophie-Germain|Paris": [
 48.85471,
 2.35768
@@ -6067,6 +6082,7 @@
 48.86632,
 2.36401
 ],
+"pavillon Maillol du CHU|Poitiers": null,
 "place Albert 1er|Montpellier": [
 43.61576,
 3.87444
@@ -7305,6 +7321,10 @@
 50.63412,
 3.06361
 ],
+"rue de Dijon|Chalon-sur-Saône": [
+46.78774,
+4.85439
+],
 "rue de Dôle|Besançon": [
 47.23591,
 6.01339
@@ -7666,6 +7686,10 @@
 2.21075
 ],
 "École Supérieure d'Art d'Aix-en-Provence|Aix-en-Provence": null,
+"École d'architecture|Nancy": [
+48.69589,
+6.19288
+],
 "École des Mines|Paris": null,
 "École des Mines|Saint-Étienne": [
 45.42388,
