@@ -2877,6 +2877,10 @@
 41.91977,
 8.73688
 ],
+"Préfecture|Annecy": [
+45.90324,
+6.13142
+],
 "Préfecture|Avignon": [
 43.9484,
 4.80517
@@ -3697,6 +3701,10 @@
 5.06573
 ],
 "bâtiment Henri Poincaré|Vandœuvre-lès-Nancy": null,
+"bâtiment Ricœur|Nanterre": [
+48.90383,
+2.21728
+],
 "bâtiment de la présidence de l'Université de Strasbourg|Strasbourg": null,
 "café de la poste|Ivry-sur-Seine": null,
 "campus 1 et 2|Caen": [
@@ -3707,6 +3715,7 @@
 48.67328,
 6.17026
 ],
+"campus Berges du Rhône|Lyon": null,
 "campus Bradois ingénierie|Nancy": null,
 "campus Carlone|Nice": [
 43.69269,
@@ -3929,6 +3938,10 @@
 "centre-ville|Dijon": [
 47.32355,
 5.04148
+],
+"centre-ville|Dunkerque": [
+51.03696,
+2.37552
 ],
 "centre-ville|Grenoble": [
 45.1902,
@@ -4301,6 +4314,10 @@
 -1.53304
 ],
 "correspondance ligne 4 / ligne 3|Paris": null,
+"cour d'appel de Douai|Douai": [
+50.36663,
+3.07842
+],
 "cours Fauriel|Saint-Étienne": [
 45.42822,
 4.40077
@@ -4876,6 +4893,10 @@
 43.52629,
 5.44542
 ],
+"le port|Vannes": [
+47.65337,
+-2.7588
+],
 "les Arènes|Toulouse": [
 43.59216,
 1.41803
@@ -5105,6 +5126,10 @@
 "lycée Denis Papin|La Courneuve": [
 48.92839,
 2.38689
+],
+"lycée Denis-Diderot|Marseille": [
+43.32497,
+5.41367
 ],
 "lycée Denis-Papin|La Courneuve": [
 48.92839,
@@ -6187,6 +6212,10 @@
 43.70112,
 7.28027
 ],
+"place Glotin|Lorient": [
+47.74593,
+-3.36206
+],
 "place Granvelle|Besançon": [
 47.23523,
 6.02601
@@ -6411,6 +6440,10 @@
 "place Viète|Fontenay-le-Comte": [
 46.4675,
 -0.80901
+],
+"place Zeus|Montpellier": [
+43.60799,
+3.89071
 ],
 "place d'Arches|Charleville-Mézières": [
 49.76402,
@@ -6911,6 +6944,7 @@
 43.46255,
 4.83834
 ],
+"port de Nantes Saint-Nazaire|Nantes": null,
 "port de Papeete|Papeete": [
 -17.52829,
 -149.57593
@@ -7366,6 +7400,7 @@
 -4.46434
 ],
 "site d'Airbus|Blagnac": null,
+"site de La Rotonde|Clermont-Ferrand": null,
 "siège de SNCF Réseau|Paris": null,
 "siège de Saint-Étienne Métropole|Saint-Étienne": null,
 "siège de Suez|Puteaux": null,
