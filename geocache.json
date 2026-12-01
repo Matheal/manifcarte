@@ -39,6 +39,10 @@
 48.89557,
 2.39342
 ],
+"8 quai Saint-Vincent|Lyon": [
+45.76817,
+4.81601
+],
 "8 rue Sergent Bobillot|Grenoble": [
 45.1824,
 5.72107
@@ -414,6 +418,10 @@
 ],
 "Campus et lycée Marie-Curie|Strasbourg": null,
 "Campus sud de santé|Amiens": null,
+"Campus universitaire|Pessac": [
+44.79993,
+-0.61361
+],
 "Campus|Grenoble": [
 45.19114,
 5.77005
@@ -1209,6 +1217,7 @@
 48.19725,
 6.44073
 ],
+"Hôtel l'Impérator|Nîmes": null,
 "INHA|Paris": [
 48.86653,
 2.33911
@@ -1919,6 +1928,7 @@
 43.51076,
 5.45977
 ],
+"Lycéens|Toulouse": null,
 "Lycées Clémenceau, Joffre et Jean Monnet|Montpellier": null,
 "Lycées Lacassagne et Lumière|Lyon": null,
 "Lycées Léonard de Vinci, Saint-Rémi et Jean-Moulin|Roubaix": null,
@@ -1934,6 +1944,10 @@
 3.18824
 ],
 "MEDEF|Le Havre": null,
+"MJC LILLEBONNE|Nancy": [
+48.69523,
+6.17832
+],
 "Mac Val|Vitry-sur-Seine": [
 48.79316,
 2.38786
@@ -2208,6 +2222,10 @@
 45.72999,
 4.86657
 ],
+"Marineland|Antibes": [
+43.61532,
+7.12608
+],
 "Marseilleveyre|Marseille": [
 43.22328,
 5.37187
@@ -2301,6 +2319,7 @@
 43.29464,
 5.37414
 ],
+"On Air|Tours": null,
 "Opéra Grand Avignon|Avignon": [
 43.94975,
 4.80533
@@ -2645,6 +2664,10 @@
 "Place de la Nation|Paris": [
 48.84837,
 2.39587
+],
+"Place de la Paix|Romorantin-Lanthenay": [
+47.35933,
+1.74353
 ],
 "Place de la République et quartier des Halles|Paris": null,
 "Place de la République et secteur des Halles|Paris": null,
@@ -3800,6 +3823,7 @@
 45.83211,
 1.26175
 ],
+"carrefour de la Résistance|Blois": null,
 "carrefour du centenaire|Chambéry": null,
 "caserne de Lille Bouvines|Lille": null,
 "caserne des pompiers|Coutances": null,
@@ -4368,6 +4392,7 @@
 "devant l'hotel de ville|Allonnes": null,
 "devant l'hôpital de Dax|Dax": null,
 "devant l'hôtel de ville|Lille": null,
+"devant l'usine Bosch|Vendôme": null,
 "devant la DSDEN place Bonet|Alençon": null,
 "devant la Mairie|Nîmes": null,
 "devant la Mairie|Pantin": null,
@@ -5527,6 +5552,10 @@
 43.60969,
 1.44185
 ],
+"lycée Pape Clément|Pessac": [
+44.80912,
+-0.64936
+],
 "lycée Pape-Clément|Pessac": [
 44.80912,
 -0.64936
@@ -6465,6 +6494,7 @@
 48.57796,
 7.75336
 ],
+"place d'Italie à place de la République|Paris": null,
 "place d'Italie|Paris": [
 48.83094,
 2.35589
@@ -6769,6 +6799,10 @@
 47.79374,
 1.07021
 ],
+"place de la libération|Dijon": [
+47.32127,
+5.04142
+],
 "place de la libération|Villefranche-sur-Saône": [
 45.98477,
 4.71697
@@ -7015,6 +7049,10 @@
 "préfecture de La Roche-sur-Yon|La Roche-sur-Yon": [
 46.66691,
 -1.42716
+],
+"préfecture de la Sarthe|Le Mans": [
+48.00194,
+0.19979
 ],
 "préfecture du Doubs|Besançon": [
 47.23297,
