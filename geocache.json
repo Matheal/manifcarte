@@ -165,6 +165,7 @@
 ],
 "Aéroport de Roissy-Charles-de-Gaulle|Tremblay-en-France": null,
 "Aéroports de Paris|Paris": null,
+"Aéroports de Roissy et Orly|Paris": null,
 "BFMTV|Paris": null,
 "Barachois|Saint-Denis": [
 -20.87448,
@@ -677,6 +678,7 @@
 48.76106,
 2.37649
 ],
+"Cinéma Comoedia|Sète": null,
 "Cité Jaune|Angers": null,
 "Cité des Congrès|Nantes": [
 47.21371,
@@ -685,6 +687,10 @@
 "Cité judiciaire|Limoges": [
 45.83174,
 1.25042
+],
+"Cité scolaire Marseilleveyre|Marseille": [
+43.23938,
+5.37925
 ],
 "Cnews|Paris": [
 48.84412,
@@ -1329,6 +1335,10 @@
 43.60911,
 1.44513
 ],
+"Jussieu|Paris": [
+48.84596,
+2.3548
+],
 "L'Antipode|Rennes": null,
 "L'Imperator|Nîmes": null,
 "L'Orientis|Lorient": null,
@@ -1672,6 +1682,10 @@
 43.53079,
 1.35266
 ],
+"Lycée Hélène Boucher|Paris": [
+48.84829,
+2.40717
+],
 "Lycée Hélène-Boucher|Paris": [
 48.84831,
 2.40717
@@ -1768,6 +1782,10 @@
 "Lycée Marie-Curie|Échirolles": [
 45.14597,
 5.71817
+],
+"Lycée Marseilleveyre|Marseille": [
+43.24013,
+5.37724
 ],
 "Lycée Mendès-France|La Roche-sur-Yon": [
 46.66724,
@@ -3250,6 +3268,10 @@
 47.37766,
 0.68892
 ],
+"TechnicAtome|Aix-en-Provence": [
+43.47959,
+5.36619
+],
 "Technopôle Brest-Iroise|Brest": [
 48.35844,
 -4.56752
@@ -3311,6 +3333,10 @@
 41.93981,
 8.74611
 ],
+"Trésor|Rennes": [
+48.11172,
+-1.68306
+],
 "UFR SLHS|Besançon": [
 47.23368,
 6.02552
@@ -3365,6 +3391,10 @@
 "Université Paris-Saclay|Gif-sur-Yvette": [
 48.71195,
 2.17153
+],
+"Université Paul Sabatier|Toulouse": [
+43.56086,
+1.46329
 ],
 "Université Paul-Valéry|Montpellier": [
 43.63015,
@@ -3561,6 +3591,10 @@
 45.18443,
 5.73667
 ],
+"aquarium de Nancy|Nancy": [
+48.69472,
+6.18794
+],
 "arrêt Tourelles Dauphine|Orléans": null,
 "autoroute A10|Tours": [
 47.47443,
@@ -3702,6 +3736,10 @@
 "boulevard de la Liberté|Rennes": [
 48.10739,
 -1.67905
+],
+"boulevard de la résistance|Vannes": [
+47.65234,
+-2.78347
 ],
 "boulevard des Coloniaux|Poitiers": null,
 "boulevard du Roi René|Angers": [
@@ -4202,6 +4240,10 @@
 45.65673,
 4.9012
 ],
+"collège Vercors|Grenoble": [
+45.17699,
+5.74387
+],
 "commissariat central|Toulon": null,
 "commissariat central|Toulouse": null,
 "commissariat d'Aubervilliers|Aubervilliers": [
@@ -4468,6 +4510,7 @@
 "devant la préfecture|Quimper": null,
 "devant la préfecture|Sarcelles": null,
 "devant la préfecture|Épinal": null,
+"devant la sous-préfecture|Val de Briey": null,
 "devant la sous-préfecture|Vendôme": null,
 "devant la statue de Louise Michel|Paris": null,
 "devant le Sénat|Paris": null,
@@ -4498,6 +4541,7 @@
 "entre République et Nation|Paris": null,
 "entre la place Garibaldi et la place Masséna|Nice": null,
 "entre la place Jean-Jaurès et la Manufacture des Tabacs|Montpellier": null,
+"entre le Mémorial et le siège du Medef|Caen": null,
 "entrepôt Geodis, port de Gennevilliers|Gennevilliers": null,
 "entrée nord de l'A63|Bayonne": null,
 "escalier Denis Papin|Blois": [
@@ -4885,6 +4929,7 @@
 "jardin Anglès|Draguignan": null,
 "jardin national, au kiosque à musique|Albi": null,
 "kiosque du jardin des Prébendes|Tours": null,
+"kiosque à musique sur les allées de la Liberté|Cannes": null,
 "kiosque|Châtellerault": null,
 "l'Écusson|Montpellier": [
 43.61084,
@@ -6987,6 +7032,10 @@
 47.64878,
 -2.75798
 ],
+"port du Havre|Le Havre": [
+49.48324,
+0.12652
+],
 "porte d'Aix|Marseille": [
 43.30185,
 5.37475
@@ -7430,6 +7479,7 @@
 "rues adjacentes à la place de la République|Paris": null,
 "rues commerçantes|La Baule-Escoublac": null,
 "rues commerçantes|Épinal": null,
+"salle Victor Hugo|Paris": null,
 "salle Voltaire|Aix-en-Provence": null,
 "salle de la Bourse|Strasbourg": null,
 "services de l'Éducation nationale|Niort": null,
@@ -7607,6 +7657,7 @@
 47.31331,
 5.06886
 ],
+"université Clermont Auvergne|Clermont": null,
 "université Grenoble Alpes|Grenoble": [
 45.19319,
 5.76519
