@@ -135,6 +135,8 @@
 -2.265
 ],
 "Autoroute A69|Castres": null,
+"Autoroute A9|Montpellier": null,
+"Autoroute A9|Saint-Jean-de-Védas": null,
 "Autoroute|Bayonne": [
 43.48753,
 -1.44885
@@ -243,6 +245,10 @@
 "Boulevard Sully|La Roche-sur-Yon": [
 46.68405,
 -1.43045
+],
+"Boulevard de la Résistance|Vannes": [
+47.64325,
+-2.77697
 ],
 "Boulevard du Roi René|Aix-en-Provence": [
 43.52391,
@@ -736,6 +742,10 @@
 48.82296,
 2.28971
 ],
+"Cour d'appel|Douai": [
+50.36663,
+3.07842
+],
 "Cours Gambetta, avenue Garibaldi et avenue Berthelot|Lyon": null,
 "Cours Guynemer|Compiègne": [
 49.42239,
@@ -770,6 +780,10 @@
 4.74399
 ],
 "Césure, 13 rue Santeuil|Paris": [
+48.83982,
+2.35396
+],
+"Césure|Paris": [
 48.83982,
 2.35396
 ],
@@ -852,6 +866,8 @@
 48.11793,
 -1.66978
 ],
+"Faculté de Lettres et de Sciences humaines|Limoges": null,
+"Faculté de Lettres|Limoges": null,
 "Faculté de Limoges|Limoges": [
 45.81319,
 1.23455
@@ -866,6 +882,10 @@
 "Faculté des Lettres et Sciences Humaines|Limoges": [
 45.81758,
 1.23054
+],
+"Faculté des Tanneurs|Tours": [
+47.3964,
+0.68191
 ],
 "Faculté du Tertre|Nantes": null,
 "Faubourg Saint-Antoine|Paris": [
@@ -1223,6 +1243,7 @@
 48.19725,
 6.44073
 ],
+"Hôtel l'Imperator|Nîmes": null,
 "Hôtel l'Impérator|Nîmes": null,
 "INHA|Paris": [
 48.86653,
@@ -1814,6 +1835,10 @@
 "Lycée Ozenne|Toulouse": [
 43.60969,
 1.44185
+],
+"Lycée Pablo Neruda|Saint-Martin-d'Hères": [
+45.1743,
+5.76159
 ],
 "Lycée Pablo-Neruda|Saint-Martin-d'Hères": [
 45.17425,
@@ -2589,6 +2614,10 @@
 46.67219,
 -1.42476
 ],
+"Place St-Denis|Montpellier": [
+43.60532,
+3.87498
+],
 "Place Sébastopol|Lille": [
 50.62881,
 3.05756
@@ -2824,6 +2853,10 @@
 "Port de Papeete|Papeete": [
 -17.52829,
 -149.57593
+],
+"Port de Saint-Nazaire|Saint-Nazaire": [
+47.27483,
+-2.19795
 ],
 "Port-Bourgenay|Talmont-Saint-Hilaire": [
 46.44402,
@@ -3116,6 +3149,10 @@
 48.86789,
 2.36388
 ],
+"SAMU|Saint-Brieuc": [
+48.49176,
+-2.74895
+],
 "SERMAC|Fort-de-France": null,
 "Saint-Cyprien|Toulouse": [
 43.59833,
@@ -3375,6 +3412,10 @@
 47.31331,
 5.06886
 ],
+"Université Jean Jaurès|Toulouse": [
+43.57838,
+1.401
+],
 "Université Jean-Jaurès|Toulouse": [
 43.57838,
 1.401
@@ -3534,6 +3575,7 @@
 ],
 "Usine Bosch|Vendôme": null,
 "Usine Euroapi|Saint-Aubin-lès-Elbeuf": null,
+"Usine Vélogy|Berre-l'Étang": null,
 "VRU|Chambéry": [
 45.61824,
 5.88495
@@ -3607,6 +3649,7 @@
 "autoroute A71|Saint-Amand-Montrond": null,
 "autoroute A72|Saint-Étienne": null,
 "autoroute A9|Perpignan": null,
+"autoroute A9|Sète": null,
 "autoroute|Saint-Étienne": null,
 "autour de lycées et universités|Paris": null,
 "avenue Albert-1er-de-Belgique|Grenoble": [
@@ -3848,6 +3891,14 @@
 -1.55261
 ],
 "campus sud de santé|Amiens": null,
+"campus universitaire de Grenoble|Grenoble": [
+45.19114,
+5.77005
+],
+"campus universitaire|Grenoble": [
+45.19292,
+5.77107
+],
 "campus universitaire|Toulon": null,
 "campus|Besançon": [
 47.21691,
@@ -4267,6 +4318,10 @@
 2.39014
 ],
 "commissariat de Lorient|Lorient": null,
+"commissariat de Montpellier|Montpellier": [
+43.60333,
+3.89146
+],
 "commissariat de Rennes|Rennes": [
 48.10625,
 -1.68658
@@ -4435,6 +4490,7 @@
 "devant l'hôpital de Dax|Dax": null,
 "devant l'hôtel de ville|Lille": null,
 "devant l'usine Bosch|Vendôme": null,
+"devant la DSDEN 93|Les Lilas": null,
 "devant la DSDEN place Bonet|Alençon": null,
 "devant la Mairie|Nîmes": null,
 "devant la Mairie|Pantin": null,
@@ -4508,6 +4564,7 @@
 "devant la préfecture|Lyon": null,
 "devant la préfecture|Nantes": null,
 "devant la préfecture|Quimper": null,
+"devant la préfecture|Saint-Lô": null,
 "devant la préfecture|Sarcelles": null,
 "devant la préfecture|Épinal": null,
 "devant la sous-préfecture|Val de Briey": null,
@@ -4537,7 +4594,15 @@
 "dépôt de bus des Lilas|Les Lilas": null,
 "dépôt de bus|Vitry-sur-Seine": null,
 "dépôt de la RATP|Les Lilas": null,
+"dépôt pétrolier de Fos-sur-Mer|Fos-sur-Mer": [
+43.45919,
+4.91349
+],
 "dépôt pétrolier de Vern-sur-Seiche|Vern-sur-Seiche": null,
+"dépôt pétrolier|Fos-sur-Mer": [
+43.45919,
+4.91349
+],
 "entre République et Nation|Paris": null,
 "entre la place Garibaldi et la place Masséna|Nice": null,
 "entre la place Jean-Jaurès et la Manufacture des Tabacs|Montpellier": null,
@@ -5221,6 +5286,10 @@
 47.74579,
 -3.37045
 ],
+"lycée Edouard Belin|Vesoul": [
+47.63298,
+6.1627
+],
 "lycée Edouard Herriot|Lyon": [
 45.76539,
 4.84517
@@ -5396,6 +5465,10 @@
 "lycée Jean-Dupuy|Tarbes": [
 43.23061,
 0.06367
+],
+"lycée Jean-François-Millet|Cherbourg-en-Cotentin": [
+49.63934,
+-1.64455
 ],
 "lycée Jean-Jacques Rousseau|Sarcelles": [
 48.99326,
@@ -5965,6 +6038,10 @@
 47.99626,
 -4.10168
 ],
+"mairie de Rezé|Rezé": [
+47.19054,
+-1.56913
+],
 "mairie de Soissons|Soissons": [
 49.36674,
 3.39437
@@ -6066,11 +6143,16 @@
 45.77931,
 3.08336
 ],
+"marché de Noël de la Défense|Puteaux": null,
 "marché de Noël|Strasbourg": null,
 "marge du centre-ville|Laval": null,
 "ministère de l'Intérieur|Paris": [
 48.87197,
 2.31735
+],
+"ministère de l'éducation nationale|Paris": [
+48.85711,
+2.32113
 ],
 "miroir d'eau|Nantes": [
 47.21503,
@@ -6139,6 +6221,7 @@
 48.69786,
 6.18473
 ],
+"parc des expos|La Roche-sur-Yon": null,
 "parc du Colosse|Saint-André": [
 -20.92668,
 55.66193
@@ -7877,6 +7960,10 @@
 47.89176,
 2.02621
 ],
+"école Paul Langevin|Achères": [
+48.96447,
+2.06571
+],
 "école Paul-Frantz|Saint-Genis-Laval": [
 45.67917,
 4.78523
@@ -7922,6 +8009,7 @@
 4.84654
 ],
 "écoles primaires|Saint-Joseph": null,
+"écoles publiques|Rezé": null,
 "écoles|Rennes": [
 48.11607,
 -1.60773
