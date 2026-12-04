@@ -126,6 +126,7 @@
 48.86178,
 2.31798
 ],
+"Assemblée nationale|Trappes": null,
 "Auchan Longuenesse|Longuenesse": [
 50.73644,
 2.27044
@@ -3007,6 +3008,10 @@
 47.21976,
 -1.55488
 ],
+"Préfecture|Nîmes": [
+43.86727,
+4.31597
+],
 "Préfecture|Pau": [
 43.29605,
 -0.36948
@@ -3022,6 +3027,10 @@
 "Préfecture|Saint-Lô": [
 49.11614,
 -1.09671
+],
+"Préfecture|Toulon": [
+43.1312,
+5.93195
 ],
 "Péage d'Orléans|Orléans": null,
 "Pôle associatif Polyblosne, 1 boulevard de Yougoslavie|Rennes": null,
@@ -6646,6 +6655,10 @@
 "place de Bretagne|Rennes": [
 48.10959,
 -1.68384
+],
+"place de Catalogne|Paris": [
+48.83697,
+2.31882
 ],
 "place de Catalogne|Perpignan": [
 42.76756,
