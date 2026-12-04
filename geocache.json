@@ -2634,6 +2634,10 @@
 50.41175,
 3.51742
 ],
+"Place d'Austerlitz|Strasbourg": [
+48.57796,
+7.75336
+],
 "Place d'Italie|Paris": [
 48.83094,
 2.35589
@@ -2794,6 +2798,10 @@
 "Place du 8 Septembre|Besançon": [
 47.23806,
 6.02447
+],
+"Place du Capitole|Toulouse": [
+43.6044,
+1.44335
 ],
 "Place du Maréchal Leclerc|Angers": [
 47.47128,
@@ -6738,6 +6746,10 @@
 -0.57038
 ],
 "place de la Bourse|Mulhouse": null,
+"place de la Bourse|Paris": [
+48.86859,
+2.34162
+],
 "place de la Bourse|Strasbourg": [
 48.57609,
 7.75348
@@ -7132,6 +7144,10 @@
 2.41379
 ],
 "porte de Charenton|Charenton-le-Pont": null,
+"porte de Clichy|Clichy": [
+48.89447,
+2.31343
+],
 "porte de Paris à la place de la République|Lille": null,
 "porte de Paris|Lille": [
 50.62962,
