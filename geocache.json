@@ -727,6 +727,10 @@
 1.6058
 ],
 "Conseil des prud'hommes de montpellier|Montpellier": null,
+"Conseil départemental|Beauvais": [
+49.43936,
+2.07242
+],
 "Conseil départemental|Niort": [
 46.33156,
 -0.46067
@@ -1019,6 +1023,7 @@
 47.33053,
 5.06436
 ],
+"Guadeloupe la Première|Les Abymes": null,
 "Guitard|Le Puy-en-Velay": [
 45.04017,
 3.90617
@@ -1391,6 +1396,10 @@
 "La Chevalière|Aix-en-Provence": [
 43.54558,
 5.43026
+],
+"La Défense|Puteaux": [
+48.89264,
+2.23731
 ],
 "La Faïencerie|Creil": [
 49.25924,
@@ -3004,6 +3013,10 @@
 45.76135,
 4.84464
 ],
+"Préfecture|Montpellier": [
+43.61143,
+3.87653
+],
 "Préfecture|Nantes": [
 47.21976,
 -1.55488
@@ -3091,6 +3104,7 @@
 45.18767,
 5.73742
 ],
+"Rectorat|Paris": null,
 "Rectorat|Toulouse": [
 43.57765,
 1.44575
@@ -3605,6 +3619,10 @@
 44.83062,
 -0.57262
 ],
+"Vieil Antibes|Antibes": [
+43.582,
+7.12645
+],
 "Vieux Port|La Rochelle": [
 46.15766,
 -1.15198
@@ -3689,6 +3707,10 @@
 "avenue Félix Faure|Villeurbanne": [
 45.75569,
 4.8758
+],
+"avenue Henri Barbusse|Villeurbanne": [
+45.76869,
+4.87948
 ],
 "avenue Janvier|Rennes": [
 48.10735,
@@ -5013,6 +5035,10 @@
 "kiosque du jardin des Prébendes|Tours": null,
 "kiosque à musique sur les allées de la Liberté|Cannes": null,
 "kiosque|Châtellerault": null,
+"l'eau|Saint-André": [
+-20.94296,
+55.64618
+],
 "l'Écusson|Montpellier": [
 43.61084,
 3.87659
@@ -7187,6 +7213,10 @@
 47.21976,
 -1.55488
 ],
+"prefecture|Annecy": [
+45.90324,
+6.13142
+],
 "presqu'île|Lyon": [
 45.80837,
 4.94258
@@ -7243,6 +7273,10 @@
 43.70329,
 -1.05636
 ],
+"préfecture|Dijon": [
+47.32413,
+5.04216
+],
 "préfecture|La Roche-sur-Yon": [
 46.66805,
 -1.42533
@@ -7266,6 +7300,10 @@
 "préfecture|Périgueux": [
 45.18126,
 0.72249
+],
+"préfecture|Reims": [
+49.25516,
+4.03431
 ],
 "préfecture|Saint-Brieuc": [
 48.51426,
