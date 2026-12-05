@@ -1024,6 +1024,10 @@
 5.06436
 ],
 "Guadeloupe la Première|Les Abymes": null,
+"Guadeloupe la Première|Pointe-à-Pitre": [
+16.20422,
+-61.44299
+],
 "Guitard|Le Puy-en-Velay": [
 45.04017,
 3.90617
@@ -2001,6 +2005,7 @@
 48.69523,
 6.17832
 ],
+"MSH Paris Nord|Paris": null,
 "Mac Val|Vitry-sur-Seine": [
 48.79316,
 2.38786
@@ -2516,6 +2521,10 @@
 48.84,
 2.32548
 ],
+"Petit Maroc|Saint-Nazaire": [
+47.27301,
+-2.20344
+],
 "Petite France|Strasbourg": [
 48.58136,
 7.74218
@@ -2913,6 +2922,10 @@
 48.84734,
 2.40809
 ],
+"Porte de la Villette|Paris": [
+48.8974,
+2.38559
+],
 "Ports européens|Marseille": null,
 "Ports français|Paris": null,
 "Ports|Le Havre": null,
@@ -2960,6 +2973,10 @@
 "Promenade d'Agde|Agde": [
 43.31405,
 3.47219
+],
+"Préfecture du Puy-de-Dôme|Clermont-Ferrand": [
+45.77595,
+3.08404
 ],
 "Préfecture du Rhône|Lyon": [
 45.76044,
@@ -3179,6 +3196,10 @@
 "République|Paris": [
 48.86789,
 2.36388
+],
+"République|Trappes": [
+48.77711,
+2.00109
 ],
 "SAMU|Saint-Brieuc": [
 48.49176,
@@ -4594,6 +4615,7 @@
 "devant la mairie|Épinal": null,
 "devant la mairie|Épinay-sur-Seine": null,
 "devant la mairie|Étaples": null,
+"devant la préfecture de Toulon|Toulon": null,
 "devant la préfecture de Vendée|La Roche-sur-Yon": null,
 "devant la préfecture|Ajaccio": null,
 "devant la préfecture|Belfort": null,
@@ -4605,6 +4627,7 @@
 "devant la préfecture|Quimper": null,
 "devant la préfecture|Saint-Lô": null,
 "devant la préfecture|Sarcelles": null,
+"devant la préfecture|Toulon": null,
 "devant la préfecture|Épinal": null,
 "devant la sous-préfecture|Val de Briey": null,
 "devant la sous-préfecture|Vendôme": null,
@@ -4622,6 +4645,7 @@
 ],
 "devant les mairies|Nancy": null,
 "devant les mairies|Paris": null,
+"devant les préfectures et sous-préfectures|Toulon": null,
 "devant les réformés|Marseille": null,
 "devant turbomeca|Tarnos": null,
 "direction académique|Saint-Brieuc": [
@@ -5086,6 +5110,7 @@
 "les boulevards|Toulouse": null,
 "local Solidaires|Marseille": null,
 "locaux de Bouygues Immobilier|Bayonne": null,
+"locaux de Guadeloupe la Première|Les Abymes": null,
 "lyc&eacute;es|Caen": null,
 "lycee Colbert|Lorient": [
 47.74532,
@@ -7092,6 +7117,7 @@
 45.98477,
 4.71697
 ],
+"place nappe|Lyon": null,
 "place saint Goery|Épinal": [
 48.174,
 6.45043
@@ -7161,6 +7187,10 @@
 "port de Papeete|Papeete": [
 -17.52829,
 -149.57593
+],
+"port de Saint-Nazaire|Saint-Nazaire": [
+47.27483,
+-2.19795
 ],
 "port de Vannes|Vannes": [
 47.64878,
@@ -7237,6 +7267,10 @@
 43.9484,
 4.80517
 ],
+"préfecture de Haute-Garonne|Toulouse": [
+43.59914,
+1.45014
+],
 "préfecture de La Roche-sur-Yon|La Roche-sur-Yon": [
 46.66691,
 -1.42716
@@ -7289,6 +7323,10 @@
 48.69325,
 6.18466
 ],
+"préfecture|Nîmes": [
+43.86727,
+4.31597
+],
 "préfecture|Paris": [
 48.84943,
 2.34835
@@ -7296,6 +7334,10 @@
 "préfecture|Pau": [
 43.29605,
 -0.36948
+],
+"préfecture|Perpignan": [
+42.69967,
+2.89331
 ],
 "préfecture|Périgueux": [
 45.18126,
