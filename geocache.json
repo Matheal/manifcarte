@@ -956,6 +956,10 @@
 45.19025,
 5.71493
 ],
+"Gare de Lyon-Part-Dieu|Lyon": [
+45.76155,
+4.85932
+],
 "Gare de Lyon|Paris": [
 48.84468,
 2.37377
@@ -1158,6 +1162,10 @@
 "Hôtel de Ville de Saint-Nazaire|Saint-Nazaire": [
 47.27483,
 -2.19795
+],
+"Hôtel de Ville|Annecy": [
+45.91562,
+6.09202
 ],
 "Hôtel de Ville|Aulnay-sous-Bois": [
 48.93565,
@@ -1995,6 +2003,10 @@
 "Lycée|Belley": [
 45.76152,
 5.69166
+],
+"Lycée|Cherbourg-en-Cotentin": [
+49.63985,
+-1.62773
 ],
 "Léonard de Vinci|Roubaix": [
 50.6728,
@@ -2938,9 +2950,21 @@
 43.4921,
 -1.3698
 ],
+"Port|Dunkerque": [
+50.971,
+2.42695
+],
+"Port|Fos-sur-Mer": [
+43.42803,
+4.97458
+],
 "Port|La Rochelle": [
 46.16237,
 -1.20752
+],
+"Port|Le Havre": [
+49.48317,
+0.09672
 ],
 "Presqu'Ile|Lyon": [
 45.76385,
@@ -5282,9 +5306,17 @@
 47.21907,
 -1.54534
 ],
+"lycée Clemenceau|Reims": [
+49.25025,
+4.04717
+],
 "lycée Colbert|Lorient": [
 47.74532,
 -3.38271
+],
+"lycée Condorcet|Paris": [
+48.87484,
+2.32763
 ],
 "lycée Corbière|Morlaix": [
 48.59895,
@@ -7279,6 +7311,10 @@
 48.00194,
 0.19979
 ],
+"préfecture du Cher|Bourges": [
+47.08084,
+2.39624
+],
 "préfecture du Doubs|Besançon": [
 47.23297,
 6.02069
@@ -7733,6 +7769,10 @@
 "sous-préfecture|Roanne": [
 46.03549,
 4.0703
+],
+"sous-préfecture|Saint-Nazaire": [
+47.27206,
+-2.20748
 ],
 "sous-préfecture|Thonon-les-Bains": [
 46.37218,
