@@ -686,6 +686,10 @@
 2.37649
 ],
 "Cinéma Comoedia|Sète": null,
+"Cise|Saint-André": [
+-20.9539,
+55.66362
+],
 "Cité Jaune|Angers": null,
 "Cité des Congrès|Nantes": [
 47.21371,
@@ -698,6 +702,10 @@
 "Cité scolaire Marseilleveyre|Marseille": [
 43.23938,
 5.37925
+],
+"Clinique de Saint-Grégoire|Saint-Grégoire": [
+48.16231,
+-1.67562
 ],
 "Cnews|Paris": [
 48.84412,
@@ -2246,6 +2254,10 @@
 49.89409,
 2.29172
 ],
+"Maison de quartier Jean Ferrat|Le Mans": [
+47.98896,
+0.21446
+],
 "Maison de retraite de la Loire|Saint-Étienne": null,
 "Maison des Arts|Le Plessis-Robinson": [
 48.778,
@@ -2383,6 +2395,10 @@
 "Nation|Paris": [
 48.84768,
 2.39552
+],
+"Naval Group|Cherbourg-en-Cotentin": [
+49.64964,
+-1.63454
 ],
 "Nordev|Saint-Denis": null,
 "Ombrière du Vieux-Port|Marseille": [
@@ -2896,6 +2912,10 @@
 "Port de Saint-Nazaire|Saint-Nazaire": [
 47.27483,
 -2.19795
+],
+"Port du Havre|Le Havre": [
+49.48324,
+0.12652
 ],
 "Port-Bourgenay|Talmont-Saint-Hilaire": [
 46.44402,
@@ -4000,6 +4020,10 @@
 "carrefour du centenaire|Chambéry": null,
 "caserne de Lille Bouvines|Lille": null,
 "caserne des pompiers|Coutances": null,
+"cathédrale Notre-Dame d'Amiens|Amiens": [
+49.89462,
+2.30203
+],
 "cathédrale de Metz|Metz": [
 49.12027,
 6.17663
@@ -4331,6 +4355,10 @@
 47.27392,
 -2.22329
 ],
+"cité scolaire de l'Harteloire|Brest": [
+48.3945,
+-4.4904
+],
 "cité scolaire internationale Jacques-Chirac|Marseille": [
 43.31586,
 5.3679
@@ -4568,6 +4596,7 @@
 1.90284
 ],
 "decheteries de Tourlaville et d'Octeville|Cherbourg-en-Cotentin": null,
+"derrière la préfecture|Metz": null,
 "devant Barthou|Pau": null,
 "devant des mairies|Saint-Brieuc": null,
 "devant l'hotel de ville|Allonnes": null,
@@ -4654,6 +4683,7 @@
 "devant la préfecture|Toulon": null,
 "devant la préfecture|Épinal": null,
 "devant la sous-préfecture|Val de Briey": null,
+"devant la sous-préfecture|Valenciennes": null,
 "devant la sous-préfecture|Vendôme": null,
 "devant la statue de Louise Michel|Paris": null,
 "devant le Sénat|Paris": null,
@@ -6244,6 +6274,7 @@
 3.08336
 ],
 "marché de Noël de la Défense|Puteaux": null,
+"marché de Noël|Angers": null,
 "marché de Noël|Strasbourg": null,
 "marge du centre-ville|Laval": null,
 "ministère de l'Intérieur|Paris": [
@@ -6320,6 +6351,10 @@
 "parc de la Pépinière|Nancy": [
 48.69786,
 6.18473
+],
+"parc des Glacis|Besançon": [
+47.24548,
+6.022
 ],
 "parc des expos|La Roche-sur-Yon": null,
 "parc du Colosse|Saint-André": [
@@ -6671,6 +6706,10 @@
 "place Sébastopol|Lille": [
 50.62881,
 3.05756
+],
+"place Sébastopol|Marseille": [
+43.29916,
+5.39748
 ],
 "place Travot|Cholet": [
 47.06172,
@@ -7387,6 +7426,10 @@
 48.51426,
 -2.76793
 ],
+"préfecture|Toulouse": [
+43.59954,
+1.45
+],
 "préfecture|Tours": [
 47.39207,
 0.69218
@@ -7879,6 +7922,7 @@
 45.77366,
 4.82296
 ],
+"universit&eacute Paul-Sabatier|Toulouse": null,
 "université Bordeaux Montesquieu|Bordeaux": null,
 "université Bordeaux Montesquieu|Pessac": null,
 "université Bourgogne Europe|Dijon": [
@@ -7990,6 +8034,10 @@
 "usine Bluebus|Quimper": null,
 "usine Bosch|Vendôme": null,
 "usine Durkopp|Vierzon": null,
+"usine LU|Nantes": [
+47.21929,
+-1.52197
+],
 "usine Lu|Nantes": [
 47.21929,
 -1.52197
