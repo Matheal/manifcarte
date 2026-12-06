@@ -63,6 +63,10 @@
 48.8535,
 2.34839
 ],
+"A20|Limoges": [
+45.83542,
+1.26448
+],
 "A47|Givors": [
 45.58442,
 4.76965
@@ -219,6 +223,10 @@
 ],
 "Bibliothèque de Paris 8|Saint-Denis": null,
 "Bibliothèque de l'université Paris 8|Paris": null,
+"Bibliothèque municipale de Lyon|Lyon": [
+45.76044,
+4.85733
+],
 "Bibliothèque universitaire|Grenoble": [
 45.20179,
 5.74489
@@ -840,6 +848,10 @@
 ],
 "Dépôt bus d'Asnières|Asnières-sur-Seine": null,
 "Dépôt bus de Pleyel|Saint-Denis": null,
+"Dépôt pétrolier|Fos-sur-Mer": [
+43.45919,
+4.91349
+],
 "Dépôts bus de Pleyel et Asnières|Paris": null,
 "EFS|Quimper": null,
 "ENS de Lyon, salle 034 – D2 (Descartes)|Lyon": null,
@@ -1391,6 +1403,10 @@
 2.3548
 ],
 "L'Antipode|Rennes": null,
+"L'Embarcadère|Aubervilliers": [
+48.91036,
+2.38298
+],
 "L'Imperator|Nîmes": null,
 "L'Orientis|Lorient": null,
 "L'Écusson|Montpellier": [
@@ -1543,6 +1559,7 @@
 50.63195,
 3.06849
 ],
+"Lizi Aérospace|Parthenay": null,
 "Loire-Atlantique|Nantes": [
 47.21864,
 -1.55414
@@ -2312,6 +2329,10 @@
 43.61532,
 7.12608
 ],
+"Marseille-Fos|Marseille": [
+43.30363,
+5.36354
+],
 "Marseilleveyre|Marseille": [
 43.22328,
 5.37187
@@ -2546,6 +2567,7 @@
 7.76989
 ],
 "Parvis de l'ancien hôtel de ville|Angers": null,
+"Parvis de la Défense|Puteaux": null,
 "Parvis de la gare matabiau|Toulouse": null,
 "Parvis du lycée Jean-Jacques Rousseau|Sarcelles": null,
 "Patinoire d'Orléans|Orléans": null,
@@ -3192,6 +3214,7 @@
 47.97866,
 0.21342
 ],
+"Roissy et Orly|Paris": null,
 "Rond Point de l'Egalité|Nanterre": null,
 "Rond point du Casino|Boulogne-sur-Mer": null,
 "Rond-Point des Champs-Élysées|Paris": [
@@ -5481,6 +5504,10 @@
 "lycée Franklin-Roosevelt|Reims": [
 49.2631,
 4.02639
+],
+"lycée François Ier|Le Havre": [
+49.49616,
+0.11445
 ],
 "lycée François Premier|Le Havre": null,
 "lycée François-Truffaut|Challans": [
