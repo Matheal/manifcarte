@@ -19,6 +19,10 @@
 43.61672,
 3.8782
 ],
+"31 rue de Rivoli|Paris": [
+48.85742,
+2.35124
+],
 "35 Avenue Sully-Prudhomme|Châtenay-Malabry": [
 48.76668,
 2.28968
@@ -83,9 +87,21 @@
 43.35799,
 5.36477
 ],
+"A9|Agde": [
+43.31247,
+3.47078
+],
+"A9|Montpellier": [
+43.61147,
+3.87686
+],
 "A9|Nîmes": [
 43.81302,
 4.34356
+],
+"A9|Sète": [
+43.40144,
+3.69598
 ],
 "Aeroports de Paris|Paris": null,
 "Agence régionale de santé|Tours": null,
@@ -427,6 +443,7 @@
 48.11874,
 -1.70215
 ],
+"Campus de l'université Paris 8|Saint-Denis": null,
 "Campus de la Doua|Villeurbanne": [
 45.78316,
 4.87117
@@ -1029,6 +1046,10 @@
 -4.08245
 ],
 "Grand Port maritime de Martinique|Fort-de-France": null,
+"Grand Port maritime|La Rochelle": [
+46.16033,
+-1.20232
+],
 "Grand Port|Fort-de-France": null,
 "Grand place|Roubaix": [
 50.69171,
@@ -1061,6 +1082,10 @@
 3.90617
 ],
 "Gymnase occupé, 21-23 rue Watt 75013 Paris|Paris": null,
+"HCL|Lyon": [
+45.7447,
+4.88947
+],
 "HEAR|Strasbourg": [
 48.58245,
 7.75905
@@ -1704,6 +1729,10 @@
 "Lycée Descartes|Tours": [
 47.39187,
 0.68921
+],
+"Lycée Edouard Belin|Vesoul": [
+47.63298,
+6.1627
 ],
 "Lycée Edouard Herriot|Lyon": [
 45.76539,
@@ -2421,6 +2450,10 @@
 48.84768,
 2.39552
 ],
+"Naval Group Toulon|Toulon": [
+43.1236,
+5.91663
+],
 "Naval Group|Cherbourg-en-Cotentin": [
 49.64964,
 -1.63454
@@ -3133,6 +3166,10 @@
 5.93195
 ],
 "Péage d'Orléans|Orléans": null,
+"Pôle Santé Sud|Le Mans": [
+47.9658,
+0.22672
+],
 "Pôle associatif Polyblosne, 1 boulevard de Yougoslavie|Rennes": null,
 "Pôle juridique et judiciaire|Bordeaux": null,
 "Quai Charles-Ravet|Chambéry": [
@@ -3707,6 +3744,7 @@
 45.61824,
 5.88495
 ],
+"Velogy|Berre-l'Étang": null,
 "Viaduc de Millau|Millau": [
 44.07998,
 3.02241
@@ -3733,6 +3771,7 @@
 ],
 "Voie ferrée|Hennebont": null,
 "Voies sur berges et grands boulevards|Angers": null,
+"Vélogy|Berre-l'Étang": null,
 "ZAC du Monné|Allonnes": null,
 "ZAC|Le Mans": [
 47.94833,
@@ -3935,6 +3974,7 @@
 "bourse du travail|Saint-Denis": null,
 "bourse du travail|Villeurbanne": null,
 "boutique Apple d'Odysseum|Montpellier": null,
+"bureau de poste de Granville|Dijon": null,
 "bâtiment Gabriel|Dijon": [
 47.31597,
 5.06573
@@ -4707,6 +4747,7 @@
 "devant la préfecture|Bourg-en-Bresse": null,
 "devant la préfecture|Charleville-Mézières": null,
 "devant la préfecture|Lyon": null,
+"devant la préfecture|Montpellier": null,
 "devant la préfecture|Nantes": null,
 "devant la préfecture|Quimper": null,
 "devant la préfecture|Saint-Lô": null,
@@ -4722,6 +4763,7 @@
 "devant le conseil départemental|Niort": null,
 "devant le lycée|Saint-Denis": null,
 "devant le tribunal|Foix": null,
+"devant le tribunal|Metz": null,
 "devant les mairies|Chambéry": null,
 "devant les mairies|Dunkerque": null,
 "devant les mairies|Metz": [
@@ -5855,6 +5897,10 @@
 -0.44119
 ],
 "lycée Paul-Louis Courrier|Tours": null,
+"lycée Paul-Robert|Les Lilas": [
+48.88296,
+2.42221
+],
 "lycée Paul-Valéry|Sète": [
 43.40162,
 3.69259
@@ -7207,6 +7253,10 @@
 47.88078,
 2.70553
 ],
+"place du Ralliement|Angers": [
+47.47118,
+-0.55228
+],
 "place du Vigan|Albi": [
 43.9273,
 2.14781
@@ -8132,6 +8182,10 @@
 "École Barbey|Bordeaux": [
 44.82802,
 -0.56352
+],
+"École Paul Langevin|Achères": [
+48.96447,
+2.06571
 ],
 "École Polytechnique|Palaiseau": [
 48.71279,
