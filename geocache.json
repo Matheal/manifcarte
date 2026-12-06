@@ -1,4 +1,8 @@
 {
+"101 rue de l'université|Paris": [
+48.86084,
+2.316
+],
 "156 boulevard Louis Blanc|La Roche-sur-Yon": [
 46.6756,
 -1.43516
@@ -3368,6 +3372,10 @@
 43.59833,
 1.43458
 ],
+"Stade Vélodrome|Marseille": [
+43.26985,
+5.39591
+],
 "Stade de la Beaujoire|Nantes": [
 47.25601,
 -1.52476
@@ -6440,6 +6448,10 @@
 48.58475,
 7.74906
 ],
+"place Camille Jullian|Bordeaux": [
+44.83893,
+-0.57233
+],
 "place Carami|Brignoles": [
 43.43377,
 6.1429
@@ -7760,9 +7772,14 @@
 ],
 "site d'Airbus|Blagnac": null,
 "site de La Rotonde|Clermont-Ferrand": null,
+"site des Tanneurs|Tours": [
+47.39634,
+0.68166
+],
 "siège de SNCF Réseau|Paris": null,
 "siège de Saint-Étienne Métropole|Saint-Étienne": null,
 "siège de Suez|Puteaux": null,
+"siège de l'université de Besançon|Besançon": null,
 "siège de la Région Grand Est|Strasbourg": null,
 "siège de la Région|Strasbourg": null,
 "siège de la SNCF|Saint-Denis": null,
