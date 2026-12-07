@@ -182,6 +182,10 @@
 48.73157,
 2.37352
 ],
+"Aéroport d'Orly|Paris": [
+48.74865,
+2.35406
+],
 "Aéroport de Nice Côte d'Azur|Nice": [
 43.65982,
 7.21375
@@ -732,6 +736,10 @@
 43.23938,
 5.37925
 ],
+"Clinique Clémentville|Montpellier": [
+43.61294,
+3.85205
+],
 "Clinique de Saint-Grégoire|Saint-Grégoire": [
 48.16231,
 -1.67562
@@ -1115,6 +1123,10 @@
 "Hopital de la Pitie-Salpetriere|Paris": [
 48.83635,
 2.36304
+],
+"Hospices Civils de Lyon|Lyon": [
+45.74287,
+4.8653
 ],
 "Hotel de ville|La Courneuve": [
 48.92742,
@@ -2623,6 +2635,7 @@
 "Parvis de l'ancien hôtel de ville|Angers": null,
 "Parvis de la Défense|Puteaux": null,
 "Parvis de la gare matabiau|Toulouse": null,
+"Parvis des droits de l'homme, place du Trocadéro|Paris": null,
 "Parvis du lycée Jean-Jacques Rousseau|Sarcelles": null,
 "Patinoire d'Orléans|Orléans": null,
 "Paul Deschanel|Paris": [
@@ -2989,6 +3002,7 @@
 43.30363,
 5.36354
 ],
+"Port de Nantes Saint-Nazaire|Nantes": null,
 "Port de Papeete|Papeete": [
 -17.52829,
 -149.57593
@@ -3021,6 +3035,10 @@
 "Porte de Charenton|Paris": [
 48.83306,
 2.40119
+],
+"Porte de Clichy|Paris": [
+48.89482,
+2.31327
 ],
 "Porte de Paris|Lille": [
 50.62962,
@@ -3197,6 +3215,10 @@
 ],
 "Pôle associatif Polyblosne, 1 boulevard de Yougoslavie|Rennes": null,
 "Pôle juridique et judiciaire|Bordeaux": null,
+"Pôle santé sud|Le Mans": [
+47.9658,
+0.22672
+],
 "Quai Charles-Ravet|Chambéry": [
 45.56765,
 5.92727
@@ -4463,6 +4485,10 @@
 47.2759,
 -2.22965
 ],
+"clinique Saint-Jean|Saint-Jean-de-Védas": [
+43.57048,
+3.83606
+],
 "collège Alexandre Macal|Saint-François": [
 16.25081,
 -61.28766
@@ -4804,6 +4830,7 @@
 48.48782,
 -2.74884
 ],
+"direction générale de l'association|Dijon": null,
 "du cinéma REX au pont Michel|Paris": null,
 "déchèteries|Cherbourg-en-Cotentin": null,
 "dépôt de bus des Lilas|Les Lilas": null,
@@ -5089,6 +5116,7 @@
 "hypercentre|Saint-Nazaire": null,
 "hypercentre|Toulouse": null,
 "hypermarché de Dillon|Fort-de-France": null,
+"hôpital Sainte-Marie|Saint-Nazaire": null,
 "hôpital de Hyères|Hyères": [
 43.03547,
 6.13917
@@ -7611,6 +7639,10 @@
 45.76203,
 4.84106
 ],
+"quai Claude Bernard|Lyon": [
+45.75526,
+4.83968
+],
 "quai Gambetta|Boulogne-sur-Mer": [
 50.72748,
 1.59889
@@ -8034,6 +8066,10 @@
 48.9094,
 2.45007
 ],
+"tribunal de Grenoble|Grenoble": [
+45.19198,
+5.71133
+],
 "tribunal de Montpellier|Montpellier": [
 43.61221,
 3.8707
@@ -8200,6 +8236,7 @@
 ],
 "usine Schaeffler|Foix": null,
 "usine Speichim|Montluçon": null,
+"usine Syngenta|Aigues-Mortes": null,
 "usine|Blanquefort": [
 44.95311,
 -0.62424
