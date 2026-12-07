@@ -863,6 +863,7 @@
 47.21666,
 -1.5472
 ],
+"Dépôt Keolis|Montesson": null,
 "Dépôt bus d'Asnières|Asnières-sur-Seine": null,
 "Dépôt bus de Pleyel|Saint-Denis": null,
 "Dépôt pétrolier|Fos-sur-Mer": [
@@ -1106,6 +1107,10 @@
 "Hopital d'Hyeres|Hyères": [
 43.03547,
 6.13917
+],
+"Hopital de Montauban|Montauban": [
+44.02173,
+1.35253
 ],
 "Hopital de la Pitie-Salpetriere|Paris": [
 48.83635,
@@ -1600,6 +1605,10 @@
 ],
 "Lyc&&e Jean-Monnet|Montpellier": null,
 "Lyc&eacute;e Joffre|Montpellier": null,
+"Lycee Curie|Menton": [
+43.77646,
+7.48527
+],
 "Lycée Albert-Camus|Firminy": [
 45.38834,
 4.28148
@@ -2313,6 +2322,10 @@
 48.778,
 2.2538
 ],
+"Maison des Syndicats|Colmar": [
+48.0735,
+7.35906
+],
 "Maison des femmes|Besançon": [
 47.25588,
 6.01716
@@ -2427,6 +2440,10 @@
 "Musée du Louvre|Paris": [
 48.86115,
 2.33803
+],
+"Mémorial|Caen": [
+49.19849,
+-0.38237
 ],
 "Mérignac Soleil|Mérignac": [
 44.83114,
@@ -4793,6 +4810,7 @@
 43.45919,
 4.91349
 ],
+"entre 50 Otages et Gare de Pt Rousseau|Nantes": null,
 "entre République et Nation|Paris": null,
 "entre la place Garibaldi et la place Masséna|Nice": null,
 "entre la place Jean-Jaurès et la Manufacture des Tabacs|Montpellier": null,
@@ -7139,6 +7157,10 @@
 48.07249,
 7.34658
 ],
+"place de la gare|Dunkerque": [
+51.03042,
+2.36855
+],
 "place de la gare|Metz": [
 49.11086,
 6.17143
@@ -7334,6 +7356,7 @@
 43.30363,
 5.36354
 ],
+"port de Commerce|La Rochelle": null,
 "port de Dégrad-des-Cannes|Remire-Montjoly": null,
 "port de Fort-de-France|Fort-de-France": [
 14.60339,
@@ -7426,6 +7449,10 @@
 "préfecture d'Avignon|Avignon": [
 43.9484,
 4.80517
+],
+"préfecture de Haute-Corse|Bastia": [
+42.70355,
+9.44827
 ],
 "préfecture de Haute-Garonne|Toulouse": [
 43.59914,
@@ -7818,6 +7845,10 @@
 48.85518,
 2.36141
 ],
+"rue de Strasbourg|Nantes": [
+47.21933,
+-1.55407
+],
 "rue de Zurich|Strasbourg": [
 48.58143,
 7.75638
@@ -7863,6 +7894,10 @@
 "siège du MEDEF|Lille": null,
 "skatepark|Saint-Nazaire": null,
 "sous les Nefs|Nantes": null,
+"sous-préfecture de Reims|Reims": [
+49.25516,
+4.03431
+],
 "sous-préfecture de Roanne|Roanne": [
 46.03551,
 4.06935
@@ -8076,6 +8111,10 @@
 "université d'Avignon|Avignon": [
 43.9497,
 4.81602
+],
+"université de Lille|Lille": [
+50.62857,
+3.12596
 ],
 "université de Nanterre|Nanterre": [
 48.90122,
