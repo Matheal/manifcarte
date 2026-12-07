@@ -2334,6 +2334,10 @@
 14.606,
 -61.06414
 ],
+"Maison des syndicats|Troyes": [
+48.2926,
+4.07326
+],
 "Maison du Don|Quimper": [
 47.98434,
 -4.09713
@@ -2656,6 +2660,10 @@
 "Place Bellecour|Lyon": [
 45.75766,
 4.83243
+],
+"Place Beraudier|Lyon": [
+45.76055,
+4.85998
 ],
 "Place Cala|Chelles": [
 48.87706,
@@ -4976,6 +4984,10 @@
 45.36464,
 5.59343
 ],
+"gare|Amiens": [
+49.89322,
+2.28344
+],
 "gare|Angers": [
 47.46436,
 -0.55621
@@ -5089,6 +5101,7 @@
 44.02318,
 1.35092
 ],
+"hôpital de Wasquehal|Wasquehal": null,
 "hôpital du Mans|Le Mans": [
 48.01541,
 0.17774
@@ -5187,6 +5200,7 @@
 48.19725,
 6.44073
 ],
+"hôtel l'Imperator|Nîmes": null,
 "hôtels de ville|Vannes": null,
 "inspection académique|Rennes": [
 48.11046,
@@ -5765,6 +5779,10 @@
 -1.45287
 ],
 "lycée La Mare-Carré|Moissy-Cramayel": null,
+"lycée Lacassagne|Lyon": [
+45.75813,
+4.87047
+],
 "lycée Langevin|Beauvais": [
 49.41463,
 2.10875
@@ -7624,6 +7642,7 @@
 3.06495
 ],
 "quartier des Halles et de République|Paris": null,
+"quartier du Mémorial|Caen": null,
 "quartier du Panthéon|Paris": [
 48.84701,
 2.34377
@@ -7905,6 +7924,10 @@
 "sous-préfecture de Vendôme|Vendôme": [
 47.79243,
 1.06669
+],
+"sous-préfecture|Alès": [
+44.12683,
+4.0805
 ],
 "sous-préfecture|Brignoles": [
 43.40693,
