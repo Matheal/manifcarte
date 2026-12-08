@@ -706,6 +706,10 @@
 5.95573
 ],
 "Chez Cicor|Douarnenez": null,
+"Chez Mon Oncle|Nantes": [
+47.21035,
+-1.56823
+],
 "Château des Ducs|Chambéry": [
 45.56546,
 5.91643
@@ -917,6 +921,7 @@
 48.78203,
 2.28554
 ],
+"Faculté Segalen|Brest": null,
 "Faculté de Droit|Rennes": [
 48.11793,
 -1.66978
@@ -1054,6 +1059,10 @@
 48.01491,
 -4.08245
 ],
+"Grand Café|Saint-Nazaire": [
+47.27314,
+-2.20615
+],
 "Grand Port maritime de Martinique|Fort-de-France": null,
 "Grand Port maritime|La Rochelle": [
 46.16033,
@@ -1143,6 +1152,7 @@
 45.74347,
 4.88262
 ],
+"Hôpital Mémorial de Saint-Lô|Saint-Lô": null,
 "Hôpital Rangueil|Toulouse": [
 43.56029,
 1.45211
@@ -1329,6 +1339,7 @@
 ],
 "Hôtel l'Imperator|Nîmes": null,
 "Hôtel l'Impérator|Nîmes": null,
+"IFSI Nord|Grenoble": null,
 "INHA|Paris": [
 48.86653,
 2.33911
@@ -1679,6 +1690,7 @@
 0.54077
 ],
 "Lycée Bertran-de-Born|Périgueux": null,
+"Lycée Bertène Juminer|Saint-Laurent-du-Maroni": null,
 "Lycée Bichat|Lunéville": [
 48.59679,
 6.50905
@@ -3015,6 +3027,14 @@
 49.48324,
 0.12652
 ],
+"Port maritime de La Réunion|Le Port": [
+-20.92927,
+55.31275
+],
+"Port maritime|Le Port": [
+-20.93453,
+55.31922
+],
 "Port-Bourgenay|Talmont-Saint-Hilaire": [
 46.44402,
 -1.67033
@@ -3622,6 +3642,10 @@
 "Université Bourgogne Europe|Dijon": [
 47.31331,
 5.06886
+],
+"Université Clermont Auvergne|Clermont-Ferrand": [
+45.77197,
+3.09176
 ],
 "Université Jean Jaurès|Toulouse": [
 43.57838,
@@ -5819,6 +5843,10 @@
 49.19701,
 -0.35996
 ],
+"lycée Le Corbusier|Aubervilliers": [
+48.91377,
+2.39023
+],
 "lycée Les Bourdonnières|Nantes": [
 47.18674,
 -1.52138
@@ -7924,6 +7952,7 @@
 "salle Victor Hugo|Paris": null,
 "salle Voltaire|Aix-en-Provence": null,
 "salle de la Bourse|Strasbourg": null,
+"secteur Michelet|Nantes": null,
 "services de l'Éducation nationale|Niort": null,
 "shop park Phare de l'Europe|Brest": [
 48.40802,
@@ -7942,6 +7971,7 @@
 "siège de la Région Grand Est|Strasbourg": null,
 "siège de la Région|Strasbourg": null,
 "siège de la SNCF|Saint-Denis": null,
+"siège des Hospices Civils de Lyon|Lyon": null,
 "siège du MEDEF|Lille": null,
 "skatepark|Saint-Nazaire": null,
 "sous les Nefs|Nantes": null,
