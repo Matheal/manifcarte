@@ -23,6 +23,10 @@
 43.61672,
 3.8782
 ],
+"261 rue de Paris|Montreuil": [
+48.85441,
+2.41677
+],
 "31 rue de Rivoli|Paris": [
 48.85742,
 2.35124
@@ -319,6 +323,10 @@
 "Bourse du travail|Angers": [
 47.47372,
 -0.54916
+],
+"Bourse du travail|Aubervilliers": [
+48.9061,
+2.37599
 ],
 "Bourse du travail|Lyon": [
 45.75921,
@@ -858,6 +866,10 @@
 2.45394
 ],
 "DSDEN du Tarn-et-Garonne|Montauban": null,
+"DSDEN|Bobigny": [
+48.9095,
+2.45394
+],
 "DSDEN|Foix": [
 42.96115,
 1.60555
@@ -1031,6 +1043,10 @@
 "Gare de Metz|Metz": [
 49.10952,
 6.17682
+],
+"Gare nord|Nantes": [
+47.21678,
+-1.54481
 ],
 "Gare|Amiens": [
 49.89322,
@@ -1992,6 +2008,10 @@
 43.77646,
 7.48527
 ],
+"Lycée Poincaré|Nancy": [
+48.69099,
+6.17866
+],
 "Lycée Pothier|Orléans": [
 47.90916,
 1.90943
@@ -2409,6 +2429,7 @@
 2.39119
 ],
 "Marches du Corum - côté esplanade|Montpellier": null,
+"Marché de Noël de la Défense|Puteaux": null,
 "Marché de Noël|Montpellier": null,
 "Marché de Noël|Nice": null,
 "Marché de Noël|Toulouse": null,
@@ -4072,6 +4093,7 @@
 "bourse du travail|Villeurbanne": null,
 "boutique Apple d'Odysseum|Montpellier": null,
 "bureau de poste de Granville|Dijon": null,
+"bâtiment Censive, campus du Tertre|Nantes": null,
 "bâtiment Gabriel|Dijon": [
 47.31597,
 5.06573
@@ -5031,6 +5053,10 @@
 45.3643,
 5.59427
 ],
+"gare d'Angers|Angers": [
+47.46436,
+-0.55621
+],
 "gare d'Annecy|Annecy": [
 45.90204,
 6.12179
@@ -5056,6 +5082,10 @@
 2.37449
 ],
 "gare de Montbéliard, av. des Alliés|Montbéliard": null,
+"gare de Nantes|Nantes": [
+47.20446,
+-1.56012
+],
 "gare de béthune|Béthune": [
 50.52135,
 2.64055
@@ -5314,6 +5344,10 @@
 "l'écusson|Montpellier": [
 43.61084,
 3.87659
+],
+"la Belle de Mai|Marseille": [
+43.31183,
+5.38713
 ],
 "la Boucle|Besançon": [
 47.24087,
@@ -5681,6 +5715,10 @@
 43.49114,
 -0.76602
 ],
+"lycée Fénelon|Lille": [
+50.63158,
+3.05771
+],
 "lycée Gabriel-Fauré|Foix": [
 42.9618,
 1.60488
@@ -5879,6 +5917,10 @@
 "lycée Laplace|Caen": [
 49.19701,
 -0.35996
+],
+"lycée Lavoisier|Roubaix": [
+50.69501,
+3.18443
 ],
 "lycée Le Corbusier|Aubervilliers": [
 48.91377,
@@ -6508,6 +6550,10 @@
 "musée du Louvre|Paris": [
 48.86115,
 2.33803
+],
+"médiathèque Malraux|Strasbourg": [
+48.57438,
+7.76033
 ],
 "médiathèque de Saint-Lô|Saint-Lô": [
 49.1261,
@@ -7896,6 +7942,10 @@
 48.111,
 -1.67456
 ],
+"rue Grenette|Lyon": [
+45.76342,
+4.83501
+],
 "rue Jean Jaurès|Brest": [
 48.39861,
 -4.47326
@@ -8133,6 +8183,10 @@
 1.45159
 ],
 "tribunal d'Alençon|Alençon": null,
+"tribunal de Bayonne|Bayonne": [
+43.4904,
+-1.4848
+],
 "tribunal de Besançon|Besançon": [
 47.2317,
 6.02511
