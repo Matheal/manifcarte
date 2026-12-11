@@ -1045,6 +1045,10 @@
 49.10952,
 6.17682
 ],
+"Gare de Nancy|Nancy": [
+48.68979,
+6.17514
+],
 "Gare nord|Nantes": [
 47.21678,
 -1.54481
@@ -2088,6 +2092,10 @@
 2.36273
 ],
 "Lycée Voltaire et Gauguin|Orléans": null,
+"Lycée Voltaire|Paris": [
+48.8641,
+2.38473
+],
 "Lycée Yves-Thépot|Quimper": [
 47.98781,
 -4.08809
@@ -3311,6 +3319,10 @@
 "RD 906|Chalon-sur-Saône": [
 46.84748,
 4.94554
+],
+"RER Luxembourg|Paris": [
+48.84008,
+2.33703
 ],
 "RN 126|Castres": null,
 "RN 165|Quéven": null,
