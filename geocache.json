@@ -191,6 +191,10 @@
 43.94916,
 4.818
 ],
+"Aéroport Roland Garros|Sainte-Marie": [
+-20.89328,
+55.5112
+],
 "Aéroport d'Orly|Orly": [
 48.73157,
 2.37352
@@ -555,6 +559,7 @@
 ],
 "Centre hospitalier intercommunale de Castres-Mazamet|Castres": null,
 "Centre hospitalier universitaire de Reims|Reims": null,
+"Centre hospitalier universitaire de Rennes|Rennes": null,
 "Centre social Renée Lods|Audincourt": [
 47.48728,
 6.8255
@@ -907,6 +912,10 @@
 "EFS|Quimper": null,
 "ENS de Lyon, salle 034 – D2 (Descartes)|Lyon": null,
 "ENSA Paris-Est|Paris": null,
+"ESAT Bastille|Paris": [
+48.85268,
+2.37186
+],
 "Eaux-ClaireS|Grenoble": [
 45.17666,
 5.70895
@@ -1269,6 +1278,10 @@
 49.12461,
 6.17612
 ],
+"Hôtel de Région|Nantes": [
+47.21037,
+-1.52599
+],
 "Hôtel de Ville de Paris|Paris": [
 48.85643,
 2.35253
@@ -1443,6 +1456,7 @@
 1.01624
 ],
 "Institut national des sciences appliquées de Blois|Blois": null,
+"Intersection des rues Rivoli et Pompidou|La Roche-sur-Yon": null,
 "Invalides à place d'Italie|Paris": null,
 "Invalides|Paris": [
 48.86034,
@@ -1966,6 +1980,10 @@
 "Lycée Mendès-France|La Roche-sur-Yon": [
 46.66724,
 -1.44738
+],
+"Lycée Mermoz|Montpellier": [
+43.61107,
+3.89235
 ],
 "Lycée Montaigne|Mulhouse": [
 47.74947,
@@ -2610,6 +2628,10 @@
 44.85357,
 0.48678
 ],
+"Palais de Justice|Chambéry": [
+45.56862,
+5.91887
+],
 "Palais de Justice|Le Havre": [
 49.49261,
 0.11794
@@ -2698,6 +2720,10 @@
 "Parlement européen|Strasbourg": [
 48.59748,
 7.76989
+],
+"Part-Dieu|Lyon": [
+45.75787,
+4.8556
 ],
 "Parvis de l'ancien hôtel de ville|Angers": null,
 "Parvis de la Défense|Puteaux": null,
@@ -4176,6 +4202,10 @@
 49.45883,
 1.06767
 ],
+"campus de Valrose|Nice": [
+43.71498,
+7.26264
+],
 "campus de Villejean|Rennes": [
 48.11874,
 -1.70215
@@ -4799,6 +4829,7 @@
 "cours des 50 otages|Nantes": null,
 "cours des 50-Otages|Nantes": null,
 "croisement boulevard de la République et avenue Jean Jaurès|Saint-Malo": null,
+"datacenter OVH|Gravelines": null,
 "de Gaulle|Orléans": [
 47.90106,
 1.90284
@@ -4807,6 +4838,7 @@
 "derrière la préfecture|Metz": null,
 "devant Barthou|Pau": null,
 "devant des mairies|Saint-Brieuc": null,
+"devant l'aéroport|Dzaoudzi": null,
 "devant l'hotel de ville|Allonnes": null,
 "devant l'hôpital de Dax|Dax": null,
 "devant l'hôtel de ville|Lille": null,
@@ -4815,6 +4847,7 @@
 "devant la DSDEN place Bonet|Alençon": null,
 "devant la Mairie|Nîmes": null,
 "devant la Mairie|Pantin": null,
+"devant la gare de Bayonne|Bayonne": null,
 "devant la gare|Annecy": null,
 "devant la gare|Charleville-Mézières": null,
 "devant la mairie d'Amiens|Amiens": null,
@@ -5346,6 +5379,7 @@
 "kiosque du jardin des Prébendes|Tours": null,
 "kiosque à musique sur les allées de la Liberté|Cannes": null,
 "kiosque|Châtellerault": null,
+"l'Imperator|Nîmes": null,
 "l'eau|Saint-André": [
 -20.94296,
 55.64618
@@ -5400,6 +5434,7 @@
 ],
 "les boulevards|Toulouse": null,
 "local Solidaires|Marseille": null,
+"locaux d'Alpine|Dieppe": null,
 "locaux de Bouygues Immobilier|Bayonne": null,
 "locaux de Guadeloupe la Première|Les Abymes": null,
 "lyc&eacute;es|Caen": null,
@@ -6685,6 +6720,7 @@
 2.36401
 ],
 "pavillon Maillol du CHU|Poitiers": null,
+"place Albert 1er à Antigone|Montpellier": null,
 "place Albert 1er|Montpellier": [
 43.61576,
 3.87444
@@ -7564,6 +7600,10 @@
 "port de Vannes|Vannes": [
 47.64878,
 -2.75798
+],
+"port de commerce|Brest": [
+48.38535,
+-4.47664
 ],
 "port du Havre|Le Havre": [
 49.48324,
