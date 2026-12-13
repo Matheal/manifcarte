@@ -354,6 +354,10 @@
 43.12921,
 5.92588
 ],
+"Bourse du travail|Toulouse": [
+43.60918,
+1.4426
+],
 "Brequigny|Rennes": [
 48.08526,
 -1.69263
@@ -382,6 +386,10 @@
 "CHU d'Amiens|Amiens": [
 49.90747,
 2.29354
+],
+"CHU d'Angers|Angers": [
+47.48356,
+-0.55652
 ],
 "CHU de Besançon|Besançon": [
 47.22504,
@@ -491,6 +499,10 @@
 "Campus|Grenoble": [
 45.19114,
 5.77005
+],
+"Canal Saint-Martin|Paris": [
+48.86896,
+2.36717
 ],
 "Capitole de Toulouse|Toulouse": [
 43.60738,
@@ -987,6 +999,10 @@
 0.68191
 ],
 "Faculté du Tertre|Nantes": null,
+"Faculté|Limoges": [
+45.81758,
+1.23054
+],
 "Faubourg Saint-Antoine|Paris": [
 48.85072,
 2.37853
@@ -2558,6 +2574,7 @@
 48.86115,
 2.33803
 ],
+"Médiathèques|Strasbourg": null,
 "Mémorial|Caen": [
 49.19849,
 -0.38237
@@ -3922,6 +3939,10 @@
 48.58274,
 7.76387
 ],
+"Urgences de Roanne|Roanne": [
+46.04232,
+4.07923
+],
 "Usine Bosch|Vendôme": null,
 "Usine Euroapi|Saint-Aubin-lès-Elbeuf": null,
 "Usine Vélogy|Berre-l'Étang": null,
@@ -5108,6 +5129,10 @@
 "foyer municipal Henri Barbusse|Roussillon": null,
 "front de mer|Saint-Nazaire": null,
 "galerie marchande Les Capucins|Thionville": null,
+"gare Châteaucreux|Saint-Étienne": [
+45.44262,
+4.4046
+],
 "gare Lille Flandres|Lille": [
 50.63638,
 3.07053
@@ -5147,6 +5172,10 @@
 "gare de La Roche-sur-Yon|La Roche-sur-Yon": [
 46.77022,
 -1.50786
+],
+"gare de La Rochelle|La Rochelle": [
+46.15274,
+-1.14565
 ],
 "gare de Lens|Lens": [
 50.42681,
@@ -6754,6 +6783,10 @@
 "place Albert 1er|Montpellier": [
 43.61576,
 3.87444
+],
+"place Ansquer|Brest": [
+48.38402,
+-4.498
 ],
 "place Aristide Briand|Cambrai": [
 50.17587,
@@ -8471,6 +8504,7 @@
 48.12968,
 -1.62707
 ],
+"usine Alpine|Dieppe": null,
 "usine Bluebus|Quimper": null,
 "usine Bosch|Vendôme": null,
 "usine Durkopp|Vierzon": null,
