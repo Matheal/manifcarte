@@ -214,6 +214,10 @@
 "Aéroport de Roissy-Charles-de-Gaulle|Tremblay-en-France": null,
 "Aéroports de Paris|Paris": null,
 "Aéroports de Roissy et Orly|Paris": null,
+"Aéroport|Sainte-Marie": [
+-20.89022,
+55.51732
+],
 "BFMTV|Paris": null,
 "Barachois|Saint-Denis": [
 -20.87448,
@@ -942,6 +946,10 @@
 49.0837,
 6.2438
 ],
+"Esplanade|Nîmes": [
+43.83591,
+4.36294
+],
 "Fac de lettres|Besançon": null,
 "Fac des Tanneurs|Tours": [
 47.39596,
@@ -1012,6 +1020,10 @@
 "Fos|Marseille": [
 43.30363,
 5.36354
+],
+"Franklin|Le Havre": [
+49.49547,
+0.11702
 ],
 "Gare Maritime|Nantes": [
 47.20559,
@@ -1171,6 +1183,10 @@
 "Hopital de la Pitie-Salpetriere|Paris": [
 48.83635,
 2.36304
+],
+"Hopital|Digne-les-Bains": [
+44.07024,
+6.17745
 ],
 "Hospices Civils de Lyon|Lyon": [
 45.74287,
@@ -2576,6 +2592,10 @@
 49.64964,
 -1.63454
 ],
+"Naval Group|Lorient": [
+47.74961,
+-3.35411
+],
 "Nordev|Saint-Denis": null,
 "Ombrière du Vieux-Port|Marseille": [
 43.29464,
@@ -3424,6 +3444,10 @@
 47.27516,
 -2.20579
 ],
+"Rue Grenette|Lyon": [
+45.76329,
+4.83262
+],
 "Rue Mumia Abu-Jamal|Paris": null,
 "Rue Saint-Antoine|Paris": [
 48.85386,
@@ -3657,6 +3681,10 @@
 "Toison d'Or|Dijon": [
 47.35537,
 5.0523
+],
+"Toulouse|Toulouse": [
+43.60446,
+1.44424
 ],
 "Tour Eiffel|Paris": [
 48.85826,
@@ -4829,6 +4857,7 @@
 "cours des 50 otages|Nantes": null,
 "cours des 50-Otages|Nantes": null,
 "croisement boulevard de la République et avenue Jean Jaurès|Saint-Malo": null,
+"croisement des rues Pompidou et Rivoli|La Roche-sur-Yon": null,
 "datacenter OVH|Gravelines": null,
 "de Gaulle|Orléans": [
 47.90106,
@@ -6407,6 +6436,7 @@
 -1.67937
 ],
 "magasin Castorama|Antibes": null,
+"magasin Relay de la gare|Bayonne": null,
 "magasin d'Antibes|Antibes": null,
 "mairie d'Amiens|Amiens": [
 49.89415,
@@ -7363,6 +7393,10 @@
 47.24003,
 6.02238
 ],
+"place de la Sorbonne|Paris": [
+48.84864,
+2.34204
+],
 "place de la Trémoille|Laval": [
 48.06885,
 -0.77263
@@ -8088,6 +8122,10 @@
 47.21933,
 -1.55407
 ],
+"rue de Trévise|Lille": [
+50.62054,
+3.07103
+],
 "rue de Zurich|Strasbourg": [
 48.58143,
 7.75638
@@ -8137,6 +8175,10 @@
 "siège de la SNCF|Saint-Denis": null,
 "siège des Hospices Civils de Lyon|Lyon": null,
 "siège du MEDEF|Lille": null,
+"siège|Montreuil": [
+48.85922,
+2.44691
+],
 "skatepark|Saint-Nazaire": null,
 "sous les Nefs|Nantes": null,
 "sous-préfecture de Reims|Reims": [
@@ -8252,6 +8294,10 @@
 1.45159
 ],
 "tribunal d'Alençon|Alençon": null,
+"tribunal d'Avignon|Avignon": [
+43.94417,
+4.81648
+],
 "tribunal de Bayonne|Bayonne": [
 43.4904,
 -1.4848
@@ -8480,6 +8526,10 @@
 "zone d'activité du Monné|Allonnes": null,
 "zone franche|Bourges": null,
 "zones commerciales|Évreux": null,
+"École Anatole-France A|Vénissieux": [
+45.69584,
+4.86613
+],
 "École Barbey|Bordeaux": [
 44.82802,
 -0.56352
@@ -8567,6 +8617,14 @@
 "école Rabelais-Richelieu|Amboise": [
 47.40993,
 0.98843
+],
+"école Ricardie|Toulouse": [
+43.58266,
+1.44882
+],
+"école Schluthfeld|Strasbourg": [
+48.56781,
+7.74915
 ],
 "école de la Ligne d'Équerre|Le Tampon": [
 -21.29675,
