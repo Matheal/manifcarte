@@ -1007,6 +1007,10 @@
 47.3964,
 0.68191
 ],
+"Faculté des lettres et sciences humaines|Limoges": [
+45.81758,
+1.23054
+],
 "Faculté du Tertre|Nantes": null,
 "Faculté|Limoges": [
 45.81758,
@@ -1095,6 +1099,10 @@
 48.68979,
 6.17514
 ],
+"Gare du Sud|Nice": [
+43.70941,
+7.2617
+],
 "Gare nord|Nantes": [
 47.21678,
 -1.54481
@@ -1149,6 +1157,10 @@
 -1.20232
 ],
 "Grand Port|Fort-de-France": null,
+"Grand Théâtre|Bordeaux": [
+44.84262,
+-0.57368
+],
 "Grand place|Roubaix": [
 50.69171,
 3.17464
@@ -1808,6 +1820,10 @@
 48.08408,
 -1.69204
 ],
+"Lycée Carcouët|Nantes": [
+47.22966,
+-1.59393
+],
 "Lycée Chaptal|Paris": [
 48.88129,
 2.31991
@@ -1924,6 +1940,10 @@
 "Lycée Hénaff|Bagnolet": [
 48.87546,
 2.43011
+],
+"Lycée Jacques-Feyder|Épinay-sur-Seine": [
+48.95486,
+2.32199
 ],
 "Lycée Jaurès|Montreuil": [
 48.8636,
@@ -2105,6 +2125,7 @@
 43.32,
 -0.36196
 ],
+"Lycée Saint-Sernin et Lycée Ozenne|Toulouse": null,
 "Lycée Saint-Sernin|Toulouse": [
 43.60331,
 1.43892
@@ -2881,6 +2902,10 @@
 49.64243,
 -1.62343
 ],
+"Place Notre Dame|Grenoble": [
+45.19278,
+5.73151
+],
 "Place République|Rennes": [
 48.10986,
 -1.67815
@@ -3423,6 +3448,10 @@
 2.35379
 ],
 "Rd Pt Oudairie|La Roche-sur-Yon": null,
+"Rectorat de Créteil|Créteil": [
+48.80017,
+2.44797
+],
 "Rectorat|Dijon": [
 47.3185,
 5.03424
@@ -3730,6 +3759,10 @@
 43.61216,
 1.45159
 ],
+"Tribunal administratif de Montreuil|Montreuil": [
+48.85583,
+2.4213
+],
 "Tribunal de Belfort|Belfort": [
 47.63949,
 6.86166
@@ -3898,6 +3931,10 @@
 48.68386,
 6.19419
 ],
+"Université de Nanterre|Nanterre": [
+48.90122,
+2.21347
+],
 "Université de Nantes|Nantes": [
 47.24546,
 -1.55199
@@ -3994,6 +4031,7 @@
 43.29458,
 5.36928
 ],
+"Village Santa Claus|Angers": null,
 "Voie ferrée|Hennebont": null,
 "Voies sur berges et grands boulevards|Angers": null,
 "Vélogy|Berre-l'Étang": null,
@@ -5005,6 +5043,7 @@
 "devant le commissariat|Dijon": null,
 "devant le conseil départemental|Niort": null,
 "devant le lycée|Saint-Denis": null,
+"devant le rectorat, 75 rue St Roch|Toulouse": null,
 "devant le tribunal|Foix": null,
 "devant le tribunal|Metz": null,
 "devant les mairies|Chambéry": null,
@@ -5354,6 +5393,10 @@
 "hôpital de Montauban|Montauban": [
 44.02318,
 1.35092
+],
+"hôpital de Roanne|Roanne": [
+46.04298,
+4.078
 ],
 "hôpital de Wasquehal|Wasquehal": null,
 "hôpital du Mans|Le Mans": [
@@ -8054,6 +8097,7 @@
 45.83771,
 3.14979
 ],
+"rond-point de Gillot|Saint-Denis": null,
 "rond-point de Kerustum|Quimper": [
 47.97926,
 -4.09468
@@ -8250,6 +8294,7 @@
 "siège de SNCF Réseau|Paris": null,
 "siège de Saint-Étienne Métropole|Saint-Étienne": null,
 "siège de Suez|Puteaux": null,
+"siège de l'Université de Lille|Lille": null,
 "siège de l'université de Besançon|Besançon": null,
 "siège de la Région Grand Est|Strasbourg": null,
 "siège de la Région|Strasbourg": null,
