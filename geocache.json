@@ -258,6 +258,10 @@
 2.63923
 ],
 "Bellevue jusqu'au lycée Sud|Le Mans": null,
+"Benta Lyon|Lyon": [
+45.68205,
+4.78553
+],
 "Bercy|Paris": [
 48.8392,
 2.38285
@@ -778,6 +782,7 @@
 43.23938,
 5.37925
 ],
+"Clinique Beausoleil|Montpellier": null,
 "Clinique Clémentville|Montpellier": [
 43.61294,
 3.85205
@@ -812,6 +817,10 @@
 "Commissariat|Boulogne-sur-Mer": [
 50.72097,
 1.6058
+],
+"Commissariat|Marseille": [
+43.39234,
+5.36728
 ],
 "Conseil des prud'hommes de montpellier|Montpellier": null,
 "Conseil départemental|Beauvais": [
@@ -1121,6 +1130,10 @@
 "Gare|Tours": [
 47.38982,
 0.69438
+],
+"Gerland|Lyon": [
+45.73238,
+4.83379
 ],
 "Gourvily|Quimper": [
 48.01491,
@@ -3258,6 +3271,7 @@
 43.31405,
 3.47219
 ],
+"Près de 16 lycées|Paris": null,
 "Préfecture du Puy-de-Dôme|Clermont-Ferrand": [
 45.77595,
 3.08404
@@ -3558,6 +3572,7 @@
 43.52925,
 5.4357
 ],
+"Sciences Po Lyon, rue du professeur Charles Appleton|Lyon": null,
 "Sciences Po Menton|Menton": null,
 "Sciences Po Strasbourg|Strasbourg": null,
 "Sciences Po Toulouse|Toulouse": null,
@@ -3706,6 +3721,10 @@
 "Tour Eiffel|Paris": [
 48.85826,
 2.2945
+],
+"Tribunal Administratif|Montreuil": [
+48.8671,
+2.4323
 ],
 "Tribunal Administratif|Toulouse": [
 43.61216,
@@ -4650,6 +4669,10 @@
 47.2759,
 -2.22965
 ],
+"clinique Beau Soleil|Montpellier": [
+43.60929,
+3.84982
+],
 "clinique Saint-Jean|Saint-Jean-de-Védas": [
 43.57048,
 3.83606
@@ -5000,6 +5023,10 @@
 -2.74884
 ],
 "direction générale de l'association|Dijon": null,
+"direction|Nantes": [
+47.21102,
+-1.55743
+],
 "du cinéma REX au pont Michel|Paris": null,
 "déchèteries|Cherbourg-en-Cotentin": null,
 "dépôt de bus des Lilas|Les Lilas": null,
@@ -5190,6 +5217,10 @@
 47.20446,
 -1.56012
 ],
+"gare de Troyes|Troyes": [
+48.29621,
+4.06489
+],
 "gare de béthune|Béthune": [
 50.52135,
 2.64055
@@ -5249,6 +5280,10 @@
 "gare|Paris": [
 48.8279,
 2.37288
+],
+"gare|Saint-Brieuc": [
+48.50732,
+-2.7649
 ],
 "gare|Saint-Nazaire": [
 47.28664,
@@ -6551,6 +6586,10 @@
 47.65837,
 -2.76093
 ],
+"mairie du 10ème|Paris": [
+48.8718,
+2.35779
+],
 "mairie du 8ème arrondissement|Lyon": [
 45.73518,
 4.8728
@@ -7244,6 +7283,10 @@
 4.85273
 ],
 "place de l'Opéra|Toulon": null,
+"place de l'Université|Strasbourg": [
+48.58453,
+7.76036
+],
 "place de l'hôtel de ville|Paris": [
 48.85645,
 2.3509
@@ -7811,6 +7854,10 @@
 43.86727,
 4.31597
 ],
+"préfecture|Orléans": [
+47.90017,
+1.91063
+],
 "préfecture|Paris": [
 48.84943,
 2.34835
@@ -8193,6 +8240,7 @@
 48.40802,
 -4.46434
 ],
+"site Naval Group|Lorient": null,
 "site d'Airbus|Blagnac": null,
 "site de La Rotonde|Clermont-Ferrand": null,
 "site des Tanneurs|Tours": [
