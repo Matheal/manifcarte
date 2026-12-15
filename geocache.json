@@ -2320,6 +2320,10 @@
 47.23683,
 6.02224
 ],
+"Mairie|Bordeaux": [
+44.88046,
+-0.52385
+],
 "Mairie|Boulogne-sur-Mer": [
 50.61922,
 1.64274
@@ -7280,6 +7284,7 @@
 47.24546,
 -1.55199
 ],
+"place de République|Saint-Denis": null,
 "place de Résistance|Quimper": [
 47.99373,
 -4.10495
@@ -7430,6 +7435,10 @@
 ],
 "place de la RÃ©publique|Paris": null,
 "place de la République et Châtelet-Les Halles|Paris": null,
+"place de la République|Bordeaux": [
+44.83489,
+-0.57988
+],
 "place de la République|Bourgoin-Jallieu": [
 45.58937,
 5.27348
@@ -7765,6 +7774,10 @@
 "porte d'Aix|Marseille": [
 43.30185,
 5.37475
+],
+"porte d'Ai|Marseille": [
+43.2896,
+5.43001
 ],
 "porte d'Italie|Paris": [
 48.81909,
@@ -8449,6 +8462,10 @@
 2.10048
 ],
 "tribunal de Périgueux|Périgueux": null,
+"tribunal de Toulouse|Toulouse": [
+43.6013,
+1.44248
+],
 "tribunal et gendarmerie|Niort": null,
 "tribunal judiciaire|Chalon-sur-Saône": null,
 "tribunal judiciaire|Grenoble": [
@@ -8521,6 +8538,8 @@
 48.85147,
 2.34109
 ],
+"université Paris|Saint-Denis": null,
+"université Par|Saint-Denis": null,
 "université Paul Valéry|Montpellier": [
 43.63015,
 3.86953
