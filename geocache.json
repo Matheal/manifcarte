@@ -831,6 +831,7 @@
 46.33156,
 -0.46067
 ],
+"Conseil régional|Montreuil": null,
 "Conservatoire d'Orléans|Orléans": [
 47.83827,
 1.93715
@@ -1700,6 +1701,10 @@
 7.29744
 ],
 "Les Halles de Lyon Paul Bocuse|Lyon": null,
+"Les Invalides|Paris": [
+48.85564,
+2.31262
+],
 "Les Nefs|Nantes": [
 47.20376,
 -1.563
@@ -1716,6 +1721,10 @@
 "Ligne 7|Paris": [
 48.89726,
 2.34119
+],
+"Ligne D|Lyon": [
+45.764,
+4.81005
 ],
 "Lille Centre|Lille": [
 50.63195,
@@ -2621,6 +2630,10 @@
 44.83114,
 -0.6568
 ],
+"Métro D|Lyon": [
+45.71505,
+4.89194
+],
 "Métro Jean-Jaures|Toulouse": null,
 "Métro Jean-Jaurès|Toulouse": null,
 "Nanterre-Université|Nanterre": [
@@ -2902,6 +2915,10 @@
 48.58331,
 7.74596
 ],
+"Place Martial Ollagnier|Briançon": [
+44.8915,
+6.64881
+],
 "Place Napoléon|Cherbourg-en-Cotentin": [
 49.64243,
 -1.62343
@@ -2909,6 +2926,10 @@
 "Place Notre Dame|Grenoble": [
 45.19278,
 5.73151
+],
+"Place René Goblet|Amiens": [
+49.89146,
+2.30234
 ],
 "Place République|Rennes": [
 48.10986,
@@ -7102,6 +7123,10 @@
 "place Notre-Dame|Grenoble": [
 45.19278,
 5.73151
+],
+"place Paul Bert|Lorient": [
+47.74725,
+-3.36079
 ],
 "place René Goblet|Amiens": [
 49.89126,
