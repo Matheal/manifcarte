@@ -43,6 +43,10 @@
 50.63179,
 3.07526
 ],
+"45 rue de Carency|Bobigny": [
+48.91053,
+2.44883
+],
 "5 Rue de l'Épée|Lyon": [
 45.75683,
 4.84336
@@ -582,6 +586,7 @@
 2.35621
 ],
 "Centre de congrès de l'Impérial|Annecy": null,
+"Centre de données OVH|Roubaix": null,
 "Centre de rétention de Vincennes|Vincennes": null,
 "Centre hospitalier de Martigues|Martigues": [
 43.41272,
@@ -3652,6 +3657,10 @@
 7.28104
 ],
 "Salle 034 – D2 (Descartes)|Lyon": null,
+"Samu de Saint-Brieuc|Saint-Brieuc": [
+48.49176,
+-2.74895
+],
 "Sanofi|Ploërmel": [
 47.93087,
 -2.36765
@@ -6030,6 +6039,10 @@
 "lycée Gimond|Aubenas": [
 44.61945,
 4.38269
+],
+"lycée Golf-Hôtel|Hyères": [
+43.13045,
+6.15707
 ],
 "lycée Grandmont|Tours": [
 47.36061,
