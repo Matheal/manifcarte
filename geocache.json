@@ -219,6 +219,10 @@
 55.51732
 ],
 "BFMTV|Paris": null,
+"Bar le Chat Noir|Nantes": [
+47.21294,
+-1.55628
+],
 "Barachois|Saint-Denis": [
 -20.87448,
 55.4464
@@ -813,6 +817,7 @@
 48.84932,
 2.34616
 ],
+"Commissariat central ou Palais de Justice de Lille|Lille": null,
 "Commissariat central|Strasbourg": null,
 "Commissariat|Boulogne-sur-Mer": [
 50.72097,
@@ -1537,6 +1542,10 @@
 16.24148,
 -61.58204
 ],
+"Jaude|Clermont-Ferrand": [
+45.77641,
+3.08214
+],
 "Jean Jaures|Toulouse": [
 43.60562,
 1.44848
@@ -1683,6 +1692,7 @@
 43.2913,
 5.35949
 ],
+"Le Pin|Agen": null,
 "Le Port|Vannes": [
 47.65337,
 -2.7588
@@ -2652,6 +2662,10 @@
 48.84768,
 2.39552
 ],
+"Naturalia|Montpellier": [
+43.60577,
+3.87527
+],
 "Naval Group Toulon|Toulon": [
 43.1236,
 5.91663
@@ -2665,11 +2679,23 @@
 -3.35411
 ],
 "Nordev|Saint-Denis": null,
+"OVHcloud|Gravelines": [
+51.01684,
+2.155
+],
 "Ombrière du Vieux-Port|Marseille": [
 43.29464,
 5.37414
 ],
 "On Air|Tours": null,
+"Opéra Bastille|Paris": [
+48.8515,
+2.37074
+],
+"Opéra Comédie|Montpellier": [
+43.60785,
+3.87873
+],
 "Opéra Grand Avignon|Avignon": [
 43.94975,
 4.80533
@@ -3059,6 +3085,7 @@
 ],
 "Place de la République et quartier des Halles|Paris": null,
 "Place de la République et secteur des Halles|Paris": null,
+"Place de la République à Place de la Nation|Paris": null,
 "Place de la République|Auch": [
 43.64635,
 0.58502
@@ -4437,6 +4464,10 @@
 4.10997
 ],
 "centre social Chorier-Berriat|Grenoble": null,
+"centre technique communautaire|Le Havre": [
+49.52519,
+0.09927
+],
 "centre unique d'encaissement|Rennes": null,
 "centre ville|Annecy": [
 45.91566,
@@ -4928,6 +4959,7 @@
 50.36663,
 3.07842
 ],
+"cour de la mairie|Montauban": null,
 "cours Fauriel|Saint-Étienne": [
 45.42822,
 4.40077
@@ -4983,6 +5015,7 @@
 "devant l'hôpital de Dax|Dax": null,
 "devant l'hôtel de ville|Lille": null,
 "devant l'usine Bosch|Vendôme": null,
+"devant la DDETS|Tours": null,
 "devant la DSDEN 93|Les Lilas": null,
 "devant la DSDEN place Bonet|Alençon": null,
 "devant la Mairie|Nîmes": null,
@@ -5052,6 +5085,7 @@
 "devant la préfecture de Toulon|Toulon": null,
 "devant la préfecture de Vendée|La Roche-sur-Yon": null,
 "devant la préfecture|Ajaccio": null,
+"devant la préfecture|Angers": null,
 "devant la préfecture|Belfort": null,
 "devant la préfecture|Blois": null,
 "devant la préfecture|Bourg-en-Bresse": null,
@@ -6671,6 +6705,10 @@
 43.31245,
 3.47893
 ],
+"mairie|Avignon": [
+43.95962,
+4.86386
+],
 "mairie|Avranches": [
 48.63375,
 -1.2573
@@ -6911,6 +6949,7 @@
 43.61087,
 1.439
 ],
+"place Bellecour et Presqu'île|Lyon": null,
 "place Bellecour|Lyon": [
 45.75766,
 4.83243
