@@ -1850,6 +1850,10 @@
 48.08408,
 -1.69204
 ],
+"Lycée Brémontier|Bordeaux": [
+44.82434,
+-0.57072
+],
 "Lycée Bréquigny|Rennes": [
 48.08408,
 -1.69204
@@ -2117,6 +2121,10 @@
 5.76167
 ],
 "Lycée Pablo-Neruda|Saint-Égrève": null,
+"Lycée Pape-Clément|Pessac": [
+44.80834,
+-0.64945
+],
 "Lycée Pasteur|Besançon": [
 47.23765,
 6.01913
@@ -2697,6 +2705,10 @@
 "OVHcloud|Gravelines": [
 51.01684,
 2.155
+],
+"OVH|Roubaix": [
+50.69293,
+3.20131
 ],
 "Ombrière du Vieux-Port|Marseille": [
 43.29464,
@@ -4811,6 +4823,10 @@
 16.25081,
 -61.28766
 ],
+"collège Edgar Varèse|Paris": [
+48.88933,
+2.38884
+],
 "collège Jaurès|Montfermeil": [
 48.89735,
 2.55925
@@ -4857,6 +4873,7 @@
 47.2324,
 6.02027
 ],
+"commissariat de Créteil 11 boulevard Jean Baptiste Oudry|Créteil": null,
 "commissariat de Forbach|Forbach": [
 49.18888,
 6.90211
@@ -5520,6 +5537,10 @@
 48.68808,
 6.1937
 ],
+"hôtel de région|Lyon": [
+45.74012,
+4.81946
+],
 "hôtel de ville|Aix-en-Provence": [
 43.52983,
 5.44724
@@ -5751,6 +5772,10 @@
 "lycée Baudelaire|Annecy": [
 45.89659,
 6.09691
+],
+"lycée Baudelaire|Roubaix": [
+50.67955,
+3.16791
 ],
 "lycée Becquerel|Tours": [
 47.3763,
@@ -6273,6 +6298,10 @@
 43.48559,
 -1.54672
 ],
+"lycée Mandela|Nantes": [
+47.20832,
+-1.53354
+],
 "lycée Marc Bloch|Bischheim": [
 48.61649,
 7.76786
@@ -6610,6 +6639,10 @@
 3.89235
 ],
 "lycée privé Saint-Dominique|Saint-Herblain": null,
+"lycée professionnel Gisèle-Halimi|Toulouse": [
+43.58514,
+1.39815
+],
 "lycée professionnel Gustave Eiffel|Reims": [
 49.27513,
 4.0293
@@ -6873,6 +6906,10 @@
 "palais de justice de Périgueux|Périgueux": [
 45.18657,
 0.72011
+],
+"palais de justice, avenue du peuple belge|Lille": [
+50.64193,
+3.06277
 ],
 "palais de justice|Chalon-sur-Saône": [
 46.78501,
@@ -7746,6 +7783,10 @@
 47.21335,
 -1.55785
 ],
+"place du Corbeau|Strasbourg": [
+48.57927,
+7.75132
+],
 "place du Maréchal de Tassigny|Strasbourg": null,
 "place du Palais de justice|Chambéry": [
 45.56862,
@@ -8428,6 +8469,7 @@
 "siège de la SNCF|Saint-Denis": null,
 "siège des Hospices Civils de Lyon|Lyon": null,
 "siège du MEDEF|Lille": null,
+"siège du conseil régional Grand Est|Metz": null,
 "siège|Montreuil": [
 48.85922,
 2.44691
