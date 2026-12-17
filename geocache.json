@@ -286,6 +286,10 @@
 45.90197,
 6.12699
 ],
+"Bords de Vienne|Limoges": [
+45.79732,
+1.14149
+],
 "Bosch|Vendôme": [
 47.77904,
 1.075
@@ -390,6 +394,7 @@
 45.76761,
 4.88765
 ],
+"CFA agricole de Lavacant|Auch": null,
 "CHIMM|Les Mureaux": null,
 "CHU d'Amiens|Amiens": [
 49.90747,
@@ -423,6 +428,7 @@
 49.43888,
 1.10743
 ],
+"CHU de Toulouse à Rangueil|Toulouse": null,
 "CHU|Nantes": null,
 "CNSMDP|Paris": [
 48.88906,
@@ -1183,6 +1189,10 @@
 "Grande Ile|Strasbourg": [
 48.58296,
 7.74783
+],
+"Gravelines|Gravelines": [
+50.97885,
+2.1233
 ],
 "Grésilles|Dijon": [
 47.33053,
@@ -2734,6 +2744,7 @@
 45.75619,
 4.78969
 ],
+"P\u0014le Sant\u0018 Sud|Le Mans": null,
 "PSA Aulnay|Aulnay-sous-Bois": [
 48.94992,
 2.52194
@@ -3556,6 +3567,10 @@
 43.52562,
 5.44481
 ],
+"Roubaix|Roubaix": [
+50.69551,
+3.16323
+],
 "Ruban Bleu|Saint-Nazaire": [
 47.27516,
 -2.20579
@@ -3774,6 +3789,10 @@
 "Technopôle de Brest Iroise|Brest": [
 48.36061,
 -4.56656
+],
+"Terre Sainte|Saint-Pierre": [
+-21.34495,
+55.48619
 ],
 "Terres Sainville|Fort-de-France": [
 14.61086,
@@ -4468,6 +4487,10 @@
 49.52519,
 0.09927
 ],
+"centre technique|Le Havre": [
+49.52688,
+0.10206
+],
 "centre unique d'encaissement|Rennes": null,
 "centre ville|Annecy": [
 45.91566,
@@ -5082,6 +5105,7 @@
 "devant la mairie|Épinal": null,
 "devant la mairie|Épinay-sur-Seine": null,
 "devant la mairie|Étaples": null,
+"devant la préfecture de Maine-et-Loire|Angers": null,
 "devant la préfecture de Toulon|Toulon": null,
 "devant la préfecture de Vendée|La Roche-sur-Yon": null,
 "devant la préfecture|Ajaccio": null,
@@ -5105,6 +5129,7 @@
 "devant le Sénat|Paris": null,
 "devant le commissariat|Dijon": null,
 "devant le conseil départemental|Niort": null,
+"devant le conseil départemental|Toulouse": null,
 "devant le lycée|Saint-Denis": null,
 "devant le rectorat, 75 rue St Roch|Toulouse": null,
 "devant le tribunal|Foix": null,
@@ -6827,6 +6852,10 @@
 49.1261,
 -1.16644
 ],
+"médiathèque|Toul": [
+48.75718,
+5.96847
+],
 "métro Jean-Jaurès|Toulouse": null,
 "palais de justice de Périgueux|Périgueux": [
 45.18657,
@@ -8307,6 +8336,10 @@
 -0.57827
 ],
 "rue d'Antibes et Croisette|Cannes": null,
+"rue d'Aubagne|Marseille": [
+43.29521,
+5.37971
+],
 "rue de Béthune|Lille": [
 50.63412,
 3.06361
@@ -8561,6 +8594,7 @@
 4.84791
 ],
 "tribunal|Metz": null,
+"tribunal|Quimper": null,
 "tribunal|Saint-Brieuc": [
 48.50873,
 -2.75187
@@ -8779,6 +8813,7 @@
 48.17072,
 6.45303
 ],
+"Écoles Léon-Blum et Anne-Frank|Couëron": null,
 "Écusson|Montpellier": [
 43.61084,
 3.87659
@@ -8807,6 +8842,10 @@
 "école Clément-Roassal|Nice": [
 43.70826,
 7.2584
+],
+"école Commandant-Arnaud|Lyon": [
+45.77928,
+4.83488
 ],
 "école Célestin-Freinet|Achères": [
 48.96121,
