@@ -1632,6 +1632,10 @@
 49.25924,
 2.47318
 ],
+"La Filature|Mulhouse": [
+47.75362,
+7.34927
+],
 "La Guillotière|Lyon": [
 45.7527,
 4.84605
@@ -1760,6 +1764,7 @@
 47.21864,
 -1.55414
 ],
+"Lorient Agglomération|Larmor-Plage": null,
 "Louvre|Paris": [
 48.86115,
 2.33803
@@ -2067,6 +2072,10 @@
 "Lycée Malherbe|Caen": [
 49.17512,
 -0.3724
+],
+"Lycée Mandela|Nantes": [
+47.20832,
+-1.53354
 ],
 "Lycée Marie-Curie|Échirolles": [
 45.14597,
@@ -3377,6 +3386,7 @@
 3.47219
 ],
 "Près de 16 lycées|Paris": null,
+"Préfecture de Clermont-Ferrand, 18 Bd Desaix|Clermont-Ferrand": null,
 "Préfecture du Puy-de-Dôme|Clermont-Ferrand": [
 45.77595,
 3.08404
@@ -4768,6 +4778,7 @@
 48.96968,
 1.09576
 ],
+"centres de données d'OVHcloud|Roubaix": null,
 "centres-villes|Cholet": null,
 "centres-villes|Dax": null,
 "centres-villes|Mont-de-Marsan": null,
@@ -5301,6 +5312,10 @@
 ],
 "fac|Brest": null,
 "foire de la Colombette|Toulouse": null,
+"fontaine des Éléphants|Chambéry": [
+45.56659,
+5.9229
+],
 "forum des entreprises de Phelma|Grenoble": null,
 "forêt de Blancpignon|Anglet": [
 43.51696,
@@ -5540,6 +5555,10 @@
 "hôtel de région|Lyon": [
 45.74012,
 4.81946
+],
+"hôtel de région|Metz": [
+49.12461,
+6.17612
 ],
 "hôtel de ville|Aix-en-Provence": [
 43.52983,
@@ -6851,6 +6870,10 @@
 46.78685,
 4.85899
 ],
+"maison des syndicats|Colmar": [
+48.0735,
+7.35906
+],
 "maison des syndicats|Le Havre": [
 49.49793,
 0.12747
@@ -8005,6 +8028,10 @@
 46.66691,
 -1.42716
 ],
+"préfecture de Maine-et-Loire|Angers": [
+47.46834,
+-0.5527
+],
 "préfecture de la Sarthe|Le Mans": [
 48.00194,
 0.19979
@@ -8443,6 +8470,10 @@
 "rues adjacentes à la place de la République|Paris": null,
 "rues commerçantes|La Baule-Escoublac": null,
 "rues commerçantes|Épinal": null,
+"région Ile-de-France|Paris": [
+48.88168,
+2.32983
+],
 "salle Victor Hugo|Paris": null,
 "salle Voltaire|Aix-en-Provence": null,
 "salle de la Bourse|Strasbourg": null,
@@ -8858,6 +8889,10 @@
 "École du Louvre|Paris": [
 48.86093,
 2.33097
+],
+"École du Puits-Carré|Évreux": [
+49.02248,
+1.15379
 ],
 "École du travail social|Échirolles": null,
 "École polytechnique|Palaiseau": [
