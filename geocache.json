@@ -962,6 +962,10 @@
 45.17666,
 5.70895
 ],
+"Ecole normale supérieure|Paris": [
+48.84171,
+2.34479
+],
 "Ecusson|Montpellier": [
 43.61084,
 3.87659
@@ -3632,6 +3636,10 @@
 48.84839,
 2.39591
 ],
+"République|Caen": [
+49.18086,
+-0.36406
+],
 "République|Lille": [
 50.59842,
 3.09845
@@ -5136,12 +5144,14 @@
 "devant la mairie|Thaon-les-Vosges": null,
 "devant la mairie|Toul": null,
 "devant la mairie|Tours": null,
+"devant la mairie|Tulle": null,
 "devant la mairie|Vence": null,
 "devant la mairie|Villejuif": null,
 "devant la mairie|Villers-lès-Nancy": null,
 "devant la mairie|Épinal": null,
 "devant la mairie|Épinay-sur-Seine": null,
 "devant la mairie|Étaples": null,
+"devant la municipalité|Besançon": null,
 "devant la préfecture de Maine-et-Loire|Angers": null,
 "devant la préfecture de Toulon|Toulon": null,
 "devant la préfecture de Vendée|La Roche-sur-Yon": null,
