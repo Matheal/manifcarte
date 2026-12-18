@@ -1158,9 +1158,17 @@
 48.65552,
 6.22798
 ],
+"Gare|Quimper": [
+48.11655,
+-4.08538
+],
 "Gare|Saint-Nazaire": [
 47.28664,
 -2.21116
+],
+"Gare|Toulouse": [
+43.64492,
+1.52399
 ],
 "Gare|Tours": [
 47.38982,
@@ -5913,6 +5921,10 @@
 48.86225,
 2.4904
 ],
+"lycée Charles|Dijon": [
+47.34857,
+5.04166
+],
 "lycée Charles|Rosny-sous-Bois": [
 48.86225,
 2.4904
@@ -6594,6 +6606,10 @@
 "lycée Victor Hugo|Colomiers": [
 43.61588,
 1.30948
+],
+"lycée Victor Hugo|Gaillac": [
+43.90347,
+1.90027
 ],
 "lycée Victor-Grignard|Cherbourg-en-Cotentin": [
 49.63894,
@@ -7836,6 +7852,7 @@
 45.78635,
 3.09892
 ],
+"place du 1er-Mai et place Delille|Clermont-Ferrand": null,
 "place du Capitole|Toulouse": [
 43.6044,
 1.44335
