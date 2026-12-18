@@ -1,73 +1,76 @@
 {
- "gdelt_last": "20261218191500",
+ "gdelt_last": "20261218224500",
  "sources": {
   "google_news": {
-   "ok": true,
-   "at": "2026-12-18T19:14:03.331955+00:00",
-   "last_ok": "2026-12-18T19:14:03.331955+00:00",
-   "fetched": 662,
-   "added": 104
+   "ok": false,
+   "at": "2026-12-18T22:50:36.785733+00:00",
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=manifestation+Nancy+when%3A7d&hl=fr&gl=FR&ceid=FR%3Afr",
+   "last_ok": "2026-12-18T19:14:03.331955+00:00"
   },
   "rss": {
    "ok": true,
-   "at": "2026-12-18T19:14:03.331955+00:00",
-   "last_ok": "2026-12-18T19:14:03.331955+00:00",
-   "fetched": 145,
-   "added": 51
+   "at": "2026-12-18T22:50:36.785733+00:00",
+   "last_ok": "2026-12-18T22:50:36.785733+00:00",
+   "fetched": 158,
+   "added": 36
   },
   "mastodon": {
    "ok": true,
-   "at": "2026-12-18T19:14:03.331955+00:00",
-   "last_ok": "2026-12-18T19:14:03.331955+00:00",
-   "fetched": 373,
-   "added": 14
+   "at": "2026-12-18T22:50:36.785733+00:00",
+   "last_ok": "2026-12-18T22:50:36.785733+00:00",
+   "fetched": 181,
+   "added": 3
   },
   "gdelt": {
    "ok": true,
-   "at": "2026-12-18T19:14:03.331955+00:00",
-   "last_ok": "2026-12-18T19:14:03.331955+00:00",
-   "fetched": 41,
-   "added": 30
+   "at": "2026-12-18T22:50:36.785733+00:00",
+   "last_ok": "2026-12-18T22:50:36.785733+00:00",
+   "fetched": 28,
+   "added": 18
   },
   "ai": {
-   "ok": false,
-   "at": "2026-12-18T19:14:03.331955+00:00",
-   "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "last_ok": "2026-12-18T07:32:58.478487+00:00"
+   "ok": true,
+   "analyzed": 300,
+   "pending": 1143,
+   "at": "2026-12-18T22:50:36.785733+00:00",
+   "fetched": 300,
+   "added": 300,
+   "model": "gemini-3.5-flash-lite",
+   "last_ok": "2026-12-18T22:50:36.785733+00:00"
   },
   "moderation": {
    "ok": true,
-   "at": "2026-12-18T19:14:03.331955+00:00",
-   "last_ok": "2026-12-18T19:14:03.331955+00:00",
+   "at": "2026-12-18T22:50:36.785733+00:00",
+   "last_ok": "2026-12-18T22:50:36.785733+00:00",
    "fetched": 5,
    "added": 2,
    "pending": 0
   },
   "demosphere": {
    "ok": true,
-   "at": "2026-12-18T19:14:03.331955+00:00",
-   "last_ok": "2026-12-18T19:14:03.331955+00:00",
+   "at": "2026-12-18T22:50:36.785733+00:00",
+   "last_ok": "2026-12-18T22:50:36.785733+00:00",
    "fetched": 9,
    "added": 0
   },
   "mobilizon": {
    "ok": true,
-   "at": "2026-12-18T19:14:03.331955+00:00",
-   "last_ok": "2026-12-18T19:14:03.331955+00:00",
-   "fetched": 20,
-   "added": 0
+   "at": "2026-12-18T22:50:36.785733+00:00",
+   "last_ok": "2026-12-18T22:50:36.785733+00:00",
+   "fetched": 21,
+   "added": 2
   },
   "bluesky": {
    "ok": true,
-   "at": "2026-12-18T19:14:03.331955+00:00",
-   "last_ok": "2026-12-18T19:14:03.331955+00:00",
-   "fetched": 323,
-   "added": 80
+   "at": "2026-12-18T22:50:36.785733+00:00",
+   "last_ok": "2026-12-18T22:50:36.785733+00:00",
+   "fetched": 332,
+   "added": 47
   }
  },
  "ai": {
   "day": "2026-12-18",
-  "calls_today": 39,
+  "calls_today": 69,
   "model": "gemini-3.5-flash-lite"
  },
  "moderation": {

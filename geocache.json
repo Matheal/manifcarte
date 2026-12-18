@@ -843,6 +843,7 @@
 43.39234,
 5.36728
 ],
+"Conseil de prud'hommes de Montargis|Montargis": null,
 "Conseil des prud'hommes de montpellier|Montpellier": null,
 "Conseil départemental|Beauvais": [
 49.43936,
@@ -936,6 +937,10 @@
 "DSDEN|Tulle": null,
 "Dans un rayon de 100 mètres autour de certains établissements|Paris": null,
 "De Jean-Jaurès à Arnaud Bernard|Toulouse": null,
+"De République à Nation|Paris": [
+48.84839,
+2.39591
+],
 "De place de la Bastille à place de l'Opéra|Paris": null,
 "Depot des Lilas|Les Lilas": null,
 "Devant la CCI|Brive-la-Gaillarde": null,
@@ -1013,6 +1018,7 @@
 48.11793,
 -1.66978
 ],
+"Faculté de Jussieu|Paris": null,
 "Faculté de Lettres et de Sciences humaines|Limoges": null,
 "Faculté de Lettres|Limoges": null,
 "Faculté de Limoges|Limoges": [
@@ -1670,6 +1676,10 @@
 43.29509,
 5.38656
 ],
+"La Plaine|Villeurbanne": [
+45.76446,
+4.8932
+],
 "La Poste|Lisieux": [
 49.16295,
 0.22199
@@ -2243,6 +2253,10 @@
 "Lycée Vaugelas|Chambéry": [
 45.56775,
 5.91741
+],
+"Lycée Victor Hugo|Gaillac": [
+43.90347,
+1.90027
 ],
 "Lycée Victor-Hugo|Paris": [
 48.85767,
@@ -3859,6 +3873,10 @@
 -21.34495,
 55.48619
 ],
+"Terre-Sainte|Saint-Pierre": [
+-21.34495,
+55.48619
+],
 "Terres Sainville|Fort-de-France": [
 14.61086,
 -61.07194
@@ -5430,6 +5448,10 @@
 47.20446,
 -1.56012
 ],
+"gare de Quimper|Quimper": [
+47.90982,
+-4.20174
+],
 "gare de Troyes|Troyes": [
 48.29621,
 4.06489
@@ -5525,6 +5547,10 @@
 "halle Iraty|Biarritz": [
 43.46421,
 -1.53599
+],
+"halle Puget|Marseille": [
+43.29968,
+5.37526
 ],
 "halle d'Iraty|Biarritz": null,
 "hotel de ville|Le Perreux-sur-Marne": null,
@@ -7853,6 +7879,10 @@
 3.09892
 ],
 "place du 1er-Mai et place Delille|Clermont-Ferrand": null,
+"place du 1er-Mai|Clermont-Ferrand": [
+45.78635,
+3.09892
+],
 "place du Capitole|Toulouse": [
 43.6044,
 1.44335
