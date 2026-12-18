@@ -265,6 +265,10 @@
 50.531,
 2.63923
 ],
+"Bellecroix|Metz": [
+49.12045,
+6.19425
+],
 "Bellevue jusqu'au lycée Sud|Le Mans": null,
 "Benta Lyon|Lyon": [
 45.68205,
@@ -447,6 +451,7 @@
 2.4542
 ],
 "CRA de Vincennes|Vincennes": null,
+"Caf de la Haute-Vienne|Limoges": null,
 "Calandreta de Pau|Pau": [
 43.30114,
 -0.36753
@@ -885,6 +890,7 @@
 49.49332,
 0.12459
 ],
+"Croisée des trams|Nantes": null,
 "Croix de Pierre|Rouen": [
 49.44458,
 1.10639
@@ -1655,6 +1661,10 @@
 "La Plaine|Marseille": [
 43.29509,
 5.38656
+],
+"La Poste|Lisieux": [
+49.16295,
+0.22199
 ],
 "La Rabine|Vannes": [
 47.65185,
@@ -3952,6 +3962,10 @@
 43.57838,
 1.401
 ],
+"Université Lumière Lyon 2|Lyon": [
+45.72063,
+4.91758
+],
 "Université Lyon 2|Lyon": [
 45.75161,
 4.83726
@@ -4502,6 +4516,7 @@
 2.35621
 ],
 "centre de régulation des appels du SAMU|Saint-Brieuc": null,
+"centre de tri postal|Vitrolles": null,
 "centre gériatrique Maillol du CHU de Poitiers|Poitiers": null,
 "centre historique|Avignon": [
 43.95197,
@@ -4811,6 +4826,10 @@
 -2.09402
 ],
 "cité scolaire Kerichen-La Pérouse|Brest": null,
+"cité scolaire Kerichen|Brest": [
+48.40641,
+-4.48197
+],
 "cité scolaire Paul-Valéry|Sète": null,
 "cité scolaire Wallon|Aubervilliers": null,
 "cité scolaire de Bandrélé|Bandrele": null,
@@ -6132,6 +6151,7 @@
 48.84831,
 2.40717
 ],
+"lycée J. Macé|Vitry-sur-Seine": null,
 "lycée Jacques Amyot|Melun": [
 48.5466,
 2.66095
@@ -7955,6 +7975,10 @@
 49.48324,
 0.12652
 ],
+"port du Rhin|Strasbourg": [
+48.57177,
+7.793
+],
 "porte d'Aix|Marseille": [
 43.30185,
 5.37475
@@ -8700,6 +8724,10 @@
 4.82296
 ],
 "universit&eacute Paul-Sabatier|Toulouse": null,
+"universite de Nantes|Nantes": [
+47.24546,
+-1.55199
+],
 "université Bordeaux Montesquieu|Bordeaux": null,
 "université Bordeaux Montesquieu|Pessac": null,
 "université Bourgogne Europe|Dijon": [
@@ -8817,6 +8845,7 @@
 "usine Alpine|Dieppe": null,
 "usine Bluebus|Quimper": null,
 "usine Bosch|Vendôme": null,
+"usine Cenexi|Hérouville-Saint-Clair": null,
 "usine Durkopp|Vierzon": null,
 "usine LU|Nantes": [
 47.21929,
