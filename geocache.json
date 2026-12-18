@@ -3433,6 +3433,10 @@
 47.23371,
 6.023
 ],
+"Préfecture|Blois": [
+47.59098,
+1.33397
+],
 "Préfecture|Bourg-en-Bresse": [
 46.20545,
 5.22503
@@ -3492,6 +3496,10 @@
 "Préfecture|Toulon": [
 43.1312,
 5.93195
+],
+"Préfecture|Épinal": [
+48.17267,
+6.44896
 ],
 "Péage d'Orléans|Orléans": null,
 "Pôle Santé Sud|Le Mans": [
@@ -7170,6 +7178,10 @@
 43.70112,
 7.28027
 ],
+"place Gaston Viens|Orly": [
+48.74446,
+2.40798
+],
 "place Glotin|Lorient": [
 47.74593,
 -3.36206
@@ -7287,6 +7299,10 @@
 4.84322
 ],
 "place Mazas|Lyon": null,
+"place Napoléon|La Roche-sur-Yon": [
+46.67088,
+-1.4262
+],
 "place New York|Angoulême": [
 45.64773,
 0.15427
