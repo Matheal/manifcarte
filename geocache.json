@@ -780,6 +780,7 @@
 45.56546,
 5.91643
 ],
+"Châtelet et Hôtel de Ville|Paris": null,
 "Châtelet les Halles|Paris": [
 48.86251,
 2.34645
@@ -1139,6 +1140,10 @@
 "Gare de Nancy|Nancy": [
 48.68979,
 6.17514
+],
+"Gare du Nord|Paris": [
+48.87957,
+2.35721
 ],
 "Gare du Sud|Nice": [
 43.70941,
@@ -2332,6 +2337,10 @@
 49.63985,
 -1.62773
 ],
+"Lycée|Paris": [
+48.86587,
+2.28043
+],
 "Léonard de Vinci|Roubaix": [
 50.6728,
 3.18824
@@ -2628,6 +2637,7 @@
 "Marché de Noël de la Défense|Puteaux": null,
 "Marché de Noël|Montpellier": null,
 "Marché de Noël|Nice": null,
+"Marché de Noël|Strasbourg": null,
 "Marché de Noël|Toulouse": null,
 "Marché des États-unis|Lyon": [
 45.72999,
@@ -7020,6 +7030,7 @@
 "marché de Noël de la Défense|Puteaux": null,
 "marché de Noël|Angers": null,
 "marché de Noël|Strasbourg": null,
+"marché de Noël|Troyes": null,
 "marge du centre-ville|Laval": null,
 "ministère de l'Intérieur|Paris": [
 48.87197,
@@ -8356,6 +8367,7 @@
 50.61938,
 3.06495
 ],
+"quartier de la gare|Angers": null,
 "quartier des Halles et de République|Paris": null,
 "quartier du Mémorial|Caen": null,
 "quartier du Panthéon|Paris": [
@@ -8511,6 +8523,10 @@
 47.21438,
 -1.56054
 ],
+"rue Brûle-Maison|Lille": [
+50.62611,
+3.06419
+],
 "rue Dante|Paris": [
 48.85122,
 2.34658
@@ -8637,6 +8653,7 @@
 "salle Voltaire|Aix-en-Provence": null,
 "salle de la Bourse|Strasbourg": null,
 "secteur Michelet|Nantes": null,
+"sens Vallier-Foch|Grenoble": null,
 "services de l'Éducation nationale|Niort": null,
 "shop park Phare de l'Europe|Brest": [
 48.40802,
