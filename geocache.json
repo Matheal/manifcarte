@@ -3409,6 +3409,10 @@
 45.80837,
 4.94258
 ],
+"Prison de Lille-Annœullin|Annœullin": [
+50.51221,
+2.93916
+],
 "Prison de la Santé|Paris": [
 48.83388,
 2.33974
@@ -4528,6 +4532,7 @@
 "carrefour de la Résistance|Blois": null,
 "carrefour du centenaire|Chambéry": null,
 "caserne de Lille Bouvines|Lille": null,
+"caserne de Saint-Eloi|Poitiers": null,
 "caserne des pompiers|Coutances": null,
 "cathédrale Notre-Dame d'Amiens|Amiens": [
 49.89462,
@@ -8234,6 +8239,10 @@
 45.18126,
 0.72249
 ],
+"préfecture|Quimper": [
+47.99422,
+-4.10353
+],
 "préfecture|Reims": [
 49.25516,
 4.03431
@@ -8337,6 +8346,10 @@
 "raffinerie de Normandie|Gonfreville-l'Orcher": [
 49.48802,
 0.24084
+],
+"rectorat de Montpellier|Montpellier": [
+43.61314,
+3.88533
 ],
 "rectorat de Paris|Paris": [
 48.88455,
@@ -8609,6 +8622,7 @@
 48.40802,
 -4.46434
 ],
+"site Kéolis de Vitry|Vitry-sur-Seine": null,
 "site Naval Group|Lorient": null,
 "site d'Airbus|Blagnac": null,
 "site de La Rotonde|Clermont-Ferrand": null,
