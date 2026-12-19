@@ -3278,6 +3278,10 @@
 47.11484,
 -2.0986
 ],
+"Pont du Corbeau|Strasbourg": [
+48.5795,
+7.75075
+],
 "Pont urgence, passerelle tribunal|Nantes": null,
 "Pont-Neuf|Poitiers": [
 46.57397,
@@ -4345,6 +4349,10 @@
 43.58397,
 1.4495
 ],
+"boulevard Dugommier|Marseille": [
+43.29884,
+5.38086
+],
 "boulevard Flammarion|Marseille": [
 43.30632,
 5.39409
@@ -4551,6 +4559,10 @@
 ],
 "centre de régulation des appels du SAMU|Saint-Brieuc": null,
 "centre de tri postal|Vitrolles": null,
+"centre et Atlantis|Nantes": [
+47.18134,
+-1.55879
+],
 "centre gériatrique Maillol du CHU de Poitiers|Poitiers": null,
 "centre historique|Avignon": [
 43.95197,
@@ -5041,6 +5053,10 @@
 49.11847,
 6.22984
 ],
+"commissariat|Nantes": [
+47.22642,
+-1.56038
+],
 "commissariat|Niort": [
 46.32445,
 -0.46464
@@ -5456,6 +5472,10 @@
 48.29621,
 4.06489
 ],
+"gare de Tulle|Tulle": [
+45.25909,
+1.75641
+],
 "gare de béthune|Béthune": [
 50.52135,
 2.64055
@@ -5544,6 +5564,7 @@
 ],
 "gymnase Sophie-Germain|Paris": null,
 "gymnase de l'Amicale laïque|Saint-Brieuc": null,
+"hall de la mairie|Le Havre": null,
 "halle Iraty|Biarritz": [
 43.46421,
 -1.53599
@@ -6280,6 +6301,10 @@
 "lycée Jean-Monnet|Yzeure": [
 46.56739,
 3.35729
+],
+"lycée Jean-Paul Sartre|Bron": [
+45.73805,
+4.92218
 ],
 "lycée Jean-Perrin|Rezé": [
 47.18174,
@@ -7693,6 +7718,10 @@
 ],
 "place de la RÃ©publique|Paris": null,
 "place de la République et Châtelet-Les Halles|Paris": null,
+"place de la République|Blois": [
+47.59,
+1.33351
+],
 "place de la République|Bordeaux": [
 44.83489,
 -0.57988
@@ -8736,6 +8765,10 @@
 "tribunal de Grenoble|Grenoble": [
 45.19198,
 5.71133
+],
+"tribunal de Montargis|Montargis": [
+47.9988,
+2.73028
 ],
 "tribunal de Montpellier|Montpellier": [
 43.61221,
