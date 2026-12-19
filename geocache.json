@@ -199,6 +199,10 @@
 -20.89328,
 55.5112
 ],
+"Aéroport Roland-Garros|Saint-Denis": [
+-20.89338,
+55.51123
+],
 "Aéroport d'Orly|Orly": [
 48.73157,
 2.37352
@@ -779,6 +783,10 @@
 "Châtelet les Halles|Paris": [
 48.86251,
 2.34645
+],
+"Châtelet|Paris": [
+48.85878,
+2.34741
 ],
 "Cimetière de Thiais|Thiais": [
 48.76106,
@@ -1604,6 +1612,10 @@
 "Jean-Jaurès|Toulouse": [
 43.60562,
 1.44848
+],
+"Jean-Macé|Lyon": [
+45.74593,
+4.84229
 ],
 "Jeanne d'Arc|Toulouse": [
 43.60911,
@@ -3767,6 +3779,10 @@
 49.18411,
 -0.36755
 ],
+"Sciences Po|Lyon": [
+45.74712,
+4.83538
+],
 "Sciences Po|Menton": null,
 "Sciences Po|Nancy": [
 48.68254,
@@ -4860,6 +4876,10 @@
 "centre|Annecy": [
 45.93699,
 6.07841
+],
+"centre|Chambéry": [
+45.68667,
+5.91369
 ],
 "centre|Lille": [
 50.63133,
@@ -8699,6 +8719,7 @@
 46.03549,
 4.0703
 ],
+"sous-préfecture|Saint-Denis": null,
 "sous-préfecture|Saint-Nazaire": [
 47.27206,
 -2.20748
