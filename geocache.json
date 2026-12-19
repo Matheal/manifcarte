@@ -187,6 +187,10 @@
 43.70174,
 7.26742
 ],
+"Avenue Jean-Jaurès|Lyon": [
+45.72709,
+4.83105
+],
 "Avenue des Gobelins|Paris": [
 48.83423,
 2.35365
@@ -1645,6 +1649,10 @@
 48.91036,
 2.38298
 ],
+"L'Estacade|Grenoble": [
+45.18563,
+5.71692
+],
 "L'Imperator|Nîmes": null,
 "L'Orientis|Lorient": null,
 "L'Écusson|Montpellier": [
@@ -2605,6 +2613,10 @@
 "Maison des Syndicats|Colmar": [
 48.0735,
 7.35906
+],
+"Maison des Syndicats|Reims": [
+49.25467,
+4.04084
 ],
 "Maison des femmes|Besançon": [
 47.25588,
@@ -3593,6 +3605,7 @@
 45.57141,
 5.91678
 ],
+"Quartier de la Krutenau|Strasbourg": null,
 "Quatre-voies Nantes-Brest|Quimperlé": null,
 "Quinconces|Bordeaux": [
 44.84549,
@@ -4244,6 +4257,10 @@
 "Voie ferrée|Hennebont": null,
 "Voies sur berges et grands boulevards|Angers": null,
 "Vélogy|Berre-l'Étang": null,
+"Waldeck|Nantes": [
+47.22737,
+-1.55243
+],
 "ZAC du Monné|Allonnes": null,
 "ZAC|Le Mans": [
 47.94833,
@@ -4735,6 +4752,7 @@
 51.03696,
 2.37552
 ],
+"centre-ville|Gap": null,
 "centre-ville|Grenoble": [
 45.1902,
 5.71495
@@ -5638,6 +5656,7 @@
 ],
 "hyper-centre|Perpignan": null,
 "hypercentre-ville|Caen": null,
+"hypercentre|Angers": null,
 "hypercentre|Annecy": null,
 "hypercentre|Caen": null,
 "hypercentre|Clermont-Ferrand": null,
