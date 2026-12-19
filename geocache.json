@@ -455,6 +455,7 @@
 2.4542
 ],
 "CRA de Vincennes|Vincennes": null,
+"Caf d'Indre-et-Loire|Tours": null,
 "Caf de la Haute-Vienne|Limoges": null,
 "Calandreta de Pau|Pau": [
 43.30114,
@@ -1096,6 +1097,10 @@
 49.49547,
 0.11702
 ],
+"Gallia|Strasbourg": [
+48.58461,
+7.75071
+],
 "Gare Maritime|Nantes": [
 47.20559,
 -1.57307
@@ -1236,6 +1241,7 @@
 50.97885,
 2.1233
 ],
+"Groupama Antilles-Guyane|Fort-de-France": null,
 "Grésilles|Dijon": [
 47.33053,
 5.06436
@@ -1342,6 +1348,10 @@
 "Hôpital de Rangueil|Toulouse": [
 43.55273,
 1.46876
+],
+"Hôpital de Roanne|Roanne": [
+46.04298,
+4.078
 ],
 "Hôpital de Vannes|Vannes": [
 47.66567,
@@ -2688,6 +2698,7 @@
 48.29604,
 4.07603
 ],
+"Mission locale|Romans-sur-Isère": null,
 "Monthieu|Saint-Étienne": [
 45.44154,
 4.41537
@@ -2773,6 +2784,7 @@
 51.01684,
 2.155
 ],
+"OVH|Gravelines": null,
 "OVH|Roubaix": [
 50.69293,
 3.20131
@@ -3808,6 +3820,7 @@
 5.4357
 ],
 "Secteur Joliverie|Nantes": null,
+"Site OVH|Gravelines": null,
 "Site de production Bosch|Vendôme": null,
 "Site pétrochimique|Berre-l'Étang": [
 43.50223,
@@ -4361,6 +4374,10 @@
 2.42569
 ],
 "bibliothèques municipales|Marseille": null,
+"bords de Vienne|Limoges": [
+45.79732,
+1.14149
+],
 "bouchon de Champagne|Troyes": null,
 "boulevard André Sautel|Angoulême": null,
 "boulevard André Sautel|La Rochelle": [
@@ -4588,6 +4605,7 @@
 48.92991,
 2.35621
 ],
+"centre de données d'OVHcloud|Strasbourg": null,
 "centre de régulation des appels du SAMU|Saint-Brieuc": null,
 "centre de tri postal|Vitrolles": null,
 "centre et Atlantis|Nantes": [
@@ -5655,6 +5673,10 @@
 4.078
 ],
 "hôpital de Wasquehal|Wasquehal": null,
+"hôpital de la Cavale Blanche|Brest": [
+48.4012,
+-4.52826
+],
 "hôpital du Mans|Le Mans": [
 48.01541,
 0.17774
@@ -8222,6 +8244,10 @@
 45.90324,
 6.13142
 ],
+"préfecture|Avignon": [
+43.9484,
+4.80517
+],
 "préfecture|Besançon": [
 47.23371,
 6.023
@@ -8277,6 +8303,10 @@
 "préfecture|Reims": [
 49.25516,
 4.03431
+],
+"préfecture|Rouen": [
+49.44627,
+1.08232
 ],
 "préfecture|Saint-Brieuc": [
 48.51426,
@@ -8366,6 +8396,10 @@
 "quartier de Moulins|Lille": [
 50.61938,
 3.06495
+],
+"quartier de la Victoire|Bordeaux": [
+44.83864,
+-0.56885
 ],
 "quartier de la gare|Angers": null,
 "quartier des Halles et de République|Paris": null,
@@ -8535,6 +8569,10 @@
 48.111,
 -1.67456
 ],
+"rue Ginette-Kolinka|Avignon": [
+43.93695,
+4.79944
+],
 "rue Grenette|Lyon": [
 45.76342,
 4.83501
@@ -8632,6 +8670,10 @@
 46.32008,
 -0.45691
 ],
+"rue de la République|Marseille": [
+43.29845,
+5.37238
+],
 "rue des Maraîchers|Paris": [
 48.8551,
 2.40615
@@ -8652,6 +8694,7 @@
 "salle Victor Hugo|Paris": null,
 "salle Voltaire|Aix-en-Provence": null,
 "salle de la Bourse|Strasbourg": null,
+"salle des fetes d'Anzin|Anzin": null,
 "secteur Michelet|Nantes": null,
 "sens Vallier-Foch|Grenoble": null,
 "services de l'Éducation nationale|Niort": null,
