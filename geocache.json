@@ -75,6 +75,7 @@
 48.89785,
 2.35868
 ],
+"A proximite de 16 lycees|Paris": null,
 "A10|Tours": [
 47.39005,
 0.68893
@@ -412,6 +413,10 @@
 ],
 "CFA agricole de Lavacant|Auch": null,
 "CHIMM|Les Mureaux": null,
+"CHP de Saint-Grégoire|Saint-Grégoire": [
+48.14297,
+-1.68662
+],
 "CHU d'Amiens|Amiens": [
 49.90747,
 2.29354
@@ -883,6 +888,10 @@
 "Conservatoire|Boulogne-Billancourt": [
 48.82296,
 2.28971
+],
+"Conservatoire|Clermont-Ferrand": [
+45.76284,
+3.11481
 ],
 "Cour d'appel|Douai": [
 50.36663,
@@ -4407,6 +4416,10 @@
 48.80704,
 2.42569
 ],
+"aéroport|Saint-Denis": [
+-20.89022,
+55.51732
+],
 "bibliothèques municipales|Marseille": null,
 "bords de Vienne|Limoges": [
 45.79732,
@@ -4987,6 +5000,10 @@
 43.60929,
 3.84982
 ],
+"clinique Saint-Didier|Avrillé": [
+47.48516,
+-0.58708
+],
 "clinique Saint-Jean|Saint-Jean-de-Védas": [
 43.57048,
 3.83606
@@ -5034,6 +5051,10 @@
 "collège Vercors|Grenoble": [
 45.17699,
 5.74387
+],
+"commissariat Noailles|Marseille": [
+43.2972,
+5.3808
 ],
 "commissariat central|Toulon": null,
 "commissariat central|Toulouse": null,
@@ -6163,6 +6184,10 @@
 "lycée Dupuy|Lorient": [
 47.74579,
 -3.37045
+],
+"lycée Déodat-de-Séverac|Toulouse": [
+43.58695,
+1.42558
 ],
 "lycée Déodat|Toulouse": [
 43.58902,
