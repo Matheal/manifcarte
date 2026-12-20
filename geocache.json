@@ -830,6 +830,10 @@
 43.61294,
 3.85205
 ],
+"Clinique Keraudren|Brest": [
+48.42963,
+-4.47711
+],
 "Clinique de Saint-Grégoire|Saint-Grégoire": [
 48.16231,
 -1.67562
@@ -1339,6 +1343,10 @@
 43.56029,
 1.45211
 ],
+"Hôpital Sainte-Marie|Clermont-Ferrand": [
+45.77967,
+3.0754
+],
 "Hôpital Sud|Rennes": [
 48.08299,
 -1.65303
@@ -1724,6 +1732,10 @@
 "La Hotoie|Amiens": [
 49.89669,
 2.28296
+],
+"La Marjorie|Lons-le-Saunier": [
+46.67914,
+5.57026
 ],
 "La Parole Errante, 9 rue François Debergue|Montreuil": [
 48.85827,
@@ -2689,6 +2701,7 @@
 "Marché de Noël de la Défense|Puteaux": null,
 "Marché de Noël|Chambéry": null,
 "Marché de Noël|Montpellier": null,
+"Marché de Noël|Nantes": null,
 "Marché de Noël|Nice": null,
 "Marché de Noël|Strasbourg": null,
 "Marché de Noël|Toulouse": null,
@@ -5845,6 +5858,10 @@
 43.1831,
 3.00468
 ],
+"hôtel de ville|Nîmes": [
+43.75763,
+4.31307
+],
 "hôtel de ville|Orthez": [
 43.48759,
 -0.7741
@@ -5904,6 +5921,7 @@
 -20.94296,
 55.64618
 ],
+"l'Écusson et les 7 Collines|Nîmes": null,
 "l'Écusson|Montpellier": [
 43.61084,
 3.87659
@@ -8303,6 +8321,7 @@
 ],
 "près du Corum|Montpellier": null,
 "près du rond-point de Poitiers Sud|Poitiers": null,
+"près du stade Vélodrome|Marseille": null,
 "préfecture d'Agen|Agen": null,
 "préfecture d'Ajaccio|Ajaccio": null,
 "préfecture d'Avignon|Avignon": [
@@ -8324,6 +8343,10 @@
 "préfecture de Maine-et-Loire|Angers": [
 47.46834,
 -0.5527
+],
+"préfecture de Meurthe-et-Moselle|Nancy": [
+48.69325,
+6.18466
 ],
 "préfecture de la Sarthe|Le Mans": [
 48.00194,
