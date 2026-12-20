@@ -738,6 +738,10 @@
 48.58263,
 7.74755
 ],
+"Centre|Toulouse": [
+43.61081,
+1.43527
+],
 "Cesame|Angers": [
 47.42203,
 -0.56309
@@ -1787,6 +1791,10 @@
 45.90187,
 6.13249
 ],
+"Leclerc|Coutances": [
+49.06809,
+-1.43068
+],
 "Les Arènes|Toulouse": [
 43.59216,
 1.41803
@@ -2657,6 +2665,7 @@
 ],
 "Marches du Corum - côté esplanade|Montpellier": null,
 "Marché de Noël de la Défense|Puteaux": null,
+"Marché de Noël|Chambéry": null,
 "Marché de Noël|Montpellier": null,
 "Marché de Noël|Nice": null,
 "Marché de Noël|Strasbourg": null,
@@ -3786,6 +3795,10 @@
 48.49176,
 -2.74895
 ],
+"Samu|Saint-Brieuc": [
+48.49176,
+-2.74895
+],
 "Sanofi|Ploërmel": [
 47.93087,
 -2.36765
@@ -4005,6 +4018,10 @@
 "Trésor|Rennes": [
 48.11172,
 -1.68306
+],
+"UBO|Brest": [
+48.39714,
+-4.49383
 ],
 "UFR SLHS|Besançon": [
 47.23368,
@@ -5307,6 +5324,7 @@
 "devant la préfecture|Quimper": null,
 "devant la préfecture|Saint-Lô": null,
 "devant la préfecture|Sarcelles": null,
+"devant la préfecture|Strasbourg": null,
 "devant la préfecture|Toulon": null,
 "devant la préfecture|Épinal": null,
 "devant la sous-préfecture|Val de Briey": null,
@@ -5357,6 +5375,7 @@
 ],
 "entre 50 Otages et Gare de Pt Rousseau|Nantes": null,
 "entre République et Nation|Paris": null,
+"entre République et Wazemmes|Lille": null,
 "entre la place Garibaldi et la place Masséna|Nice": null,
 "entre la place Jean-Jaurès et la Manufacture des Tabacs|Montpellier": null,
 "entre le Mémorial et le siège du Medef|Caen": null,
@@ -8653,6 +8672,10 @@
 43.29521,
 5.37971
 ],
+"rue d'Ulm|Paris": [
+48.8435,
+2.34479
+],
 "rue de Béthune|Lille": [
 50.63412,
 3.06361
@@ -8732,6 +8755,7 @@
 "siège de SNCF Réseau|Paris": null,
 "siège de Saint-Étienne Métropole|Saint-Étienne": null,
 "siège de Suez|Puteaux": null,
+"siège de l'ARS Bretagne|Rennes": null,
 "siège de l'Université de Lille|Lille": null,
 "siège de l'université de Besançon|Besançon": null,
 "siège de la Région Grand Est|Strasbourg": null,
