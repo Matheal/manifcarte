@@ -1111,6 +1111,10 @@
 43.30363,
 5.36354
 ],
+"Foyer Notre-Dame|Besançon": [
+47.25423,
+6.0273
+],
 "Franklin|Le Havre": [
 49.49547,
 0.11702
@@ -1462,6 +1466,10 @@
 -2.21367
 ],
 "Hôtel de police, boulevard de la Tour d'Auvergne|Rennes": null,
+"Hôtel de police|Bordeaux": [
+44.83492,
+-0.58885
+],
 "Hôtel de police|Le Havre": null,
 "Hôtel de ville|Arras": [
 50.29119,
@@ -1815,6 +1823,10 @@
 7.29744
 ],
 "Les Halles de Lyon Paul Bocuse|Lyon": null,
+"Les Halles|Paris": [
+48.86245,
+2.34606
+],
 "Les Invalides|Paris": [
 48.85564,
 2.31262
@@ -2810,6 +2822,10 @@
 47.74961,
 -3.35411
 ],
+"Noailles|Marseille": [
+43.29685,
+5.38122
+],
 "Nordev|Saint-Denis": null,
 "OVHcloud|Gravelines": [
 51.01684,
@@ -3360,6 +3376,10 @@
 44.83697,
 -0.57807
 ],
+"Port de Dunkerque|Dunkerque": [
+50.971,
+2.42695
+],
 "Port de Marseille-Fos|Marseille": [
 43.30363,
 5.36354
@@ -3607,6 +3627,10 @@
 47.9658,
 0.22672
 ],
+"Quai Augagneur|Lyon": [
+45.76203,
+4.84106
+],
 "Quai Charles-Ravet|Chambéry": [
 45.56765,
 5.92727
@@ -3625,6 +3649,10 @@
 5.91678
 ],
 "Quartier de la Krutenau|Strasbourg": null,
+"Quartier latin|Paris": [
+48.8486,
+2.34252
+],
 "Quatre-voies Nantes-Brest|Quimperlé": null,
 "Quinconces|Bordeaux": [
 44.84549,
@@ -3642,6 +3670,7 @@
 "RN 165|Quéven": null,
 "RN 165|Vannes": null,
 "RN165|Lorient": null,
+"RN165|Vannes": null,
 "RN174 et A84|Saint-Lô": null,
 "RN20|Foix": [
 42.9639,
@@ -3868,6 +3897,10 @@
 ],
 "Siège du Groupe ADP|Tremblay-en-France": null,
 "Solidarité Femmes 44|Nantes": null,
+"Sorbonne Paris Nord|Villetaneuse": [
+48.95664,
+2.3406
+],
 "Sorbonne-Université|Paris": [
 48.83799,
 2.36112
@@ -3984,6 +4017,7 @@
 47.35537,
 5.0523
 ],
+"Toulouse-Palays|Toulouse": null,
 "Toulouse|Toulouse": [
 43.60446,
 1.44424
@@ -5109,6 +5143,10 @@
 48.88245,
 2.41483
 ],
+"commissariat du 10e|Paris": [
+48.88086,
+2.36629
+],
 "commissariat du 5e arrondissement, 4 rue de la Montagne St-Geneviève|Paris": null,
 "commissariat du Mans|Le Mans": [
 47.97216,
@@ -5919,6 +5957,7 @@
 "locaux d'Alpine|Dieppe": null,
 "locaux de Bouygues Immobilier|Bayonne": null,
 "locaux de Guadeloupe la Première|Les Abymes": null,
+"lyc&e9e Lavoisier|Roubaix": null,
 "lyc&eacute;es|Caen": null,
 "lycee Colbert|Lorient": [
 47.74532,
@@ -7218,6 +7257,7 @@
 48.38235,
 -4.48855
 ],
+"parking de la Plaine|Pontivy": null,
 "parking-relais du Jas de Bouffan|Aix-en-Provence": [
 43.53052,
 5.41632
@@ -7557,6 +7597,10 @@
 "place Sebastopol|Lille": [
 50.62921,
 3.05738
+],
+"place Simone Veil|Nancy": [
+48.68988,
+6.17526
 ],
 "place Soult|Castres": [
 43.60397,
