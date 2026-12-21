@@ -657,6 +657,7 @@
 46.15647,
 -1.15559
 ],
+"Centre-ville|Le Havre": null,
 "Centre-ville|Le Mans": [
 48.00174,
 0.20306
@@ -716,6 +717,10 @@
 "Centre-ville|Reims": [
 49.25899,
 4.02438
+],
+"Centre-ville|Rouen": [
+49.40697,
+1.05032
 ],
 "Centre-ville|Saint-Nazaire": [
 47.27483,
@@ -2734,6 +2739,10 @@
 2.3112
 ],
 "Metro Jean Jaurès|Toulouse": null,
+"Micromania|Nice": [
+43.70295,
+7.26626
+],
 "Mindin|Saint-Brevin-les-Pins": [
 47.26709,
 -2.16747
@@ -2993,6 +3002,10 @@
 "Paris Event Center, La Villette|Paris": [
 48.89872,
 2.38864
+],
+"Paris|Paris": [
+48.85889,
+2.32004
 ],
 "Parlement Européen|Strasbourg": [
 48.59748,
