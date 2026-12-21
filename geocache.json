@@ -152,6 +152,10 @@
 2.2957
 ],
 "Amphi Pacault|Lyon": null,
+"Antony|Paris": [
+48.84711,
+2.25989
+],
 "Aquarium de Saint-Malo|Saint-Malo": [
 48.6219,
 -1.99365
@@ -5447,6 +5451,7 @@
 ],
 "du cinéma REX au pont Michel|Paris": null,
 "déchèteries|Cherbourg-en-Cotentin": null,
+"dépôt TotalEnergies de Vern-sur-Seiche|Vern-sur-Seiche": null,
 "dépôt de bus des Lilas|Les Lilas": null,
 "dépôt de bus|Vitry-sur-Seine": null,
 "dépôt de la RATP|Les Lilas": null,
@@ -5459,6 +5464,7 @@
 43.45919,
 4.91349
 ],
+"dépôt pétrolier|Vern-sur-Seiche": null,
 "entre 50 Otages et Gare de Pt Rousseau|Nantes": null,
 "entre République et Nation|Paris": null,
 "entre République et Wazemmes|Lille": null,
@@ -9188,6 +9194,7 @@
 "usine Bosch|Vendôme": null,
 "usine Cenexi|Hérouville-Saint-Clair": null,
 "usine Durkopp|Vierzon": null,
+"usine Hutchinson|Fleury-les-Aubrais": null,
 "usine LU|Nantes": [
 47.21929,
 -1.52197
