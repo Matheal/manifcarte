@@ -2967,6 +2967,10 @@
 2.34605
 ],
 "Papillons Blancs|Dunkerque": null,
+"Parc Blandan|Lyon": [
+45.74595,
+4.85122
+],
 "Parc Expo|Mulhouse": [
 47.76479,
 7.33591
@@ -4753,6 +4757,10 @@
 0.10206
 ],
 "centre unique d'encaissement|Rennes": null,
+"centre ville|Angoulême": [
+45.66901,
+0.16578
+],
 "centre ville|Annecy": [
 45.91566,
 6.09125
@@ -7310,6 +7318,7 @@
 ],
 "parvis de l'hôtel de Ville|Grenoble": null,
 "parvis de l'hôtel de ville|La Seyne-sur-Mer": null,
+"parvis de la gare de Châteaucreux|Saint-Étienne": null,
 "parvis de la gare|Grenoble": [
 45.18488,
 5.78498
@@ -8379,6 +8388,10 @@
 47.23297,
 6.02069
 ],
+"préfecture du Finistère|Quimper": [
+47.99422,
+-4.10353
+],
 "préfecture du Mans|Le Mans": [
 48.00084,
 0.19724
@@ -8543,6 +8556,10 @@
 "quais|Quimper": [
 47.99528,
 -4.10024
+],
+"quartier Jean-Médecin|Nice": [
+43.70499,
+7.26162
 ],
 "quartier de Moulins|Lille": [
 50.61938,
