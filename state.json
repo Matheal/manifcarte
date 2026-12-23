@@ -1,76 +1,73 @@
 {
- "gdelt_last": "20261223104500",
+ "gdelt_last": "20261223170000",
  "sources": {
   "google_news": {
-   "ok": false,
-   "at": "2026-12-23T10:49:05.944909+00:00",
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=rassemblement+Nancy+when%3A7d&hl=fr&gl=FR&ceid=FR%3Afr",
-   "last_ok": "2026-12-23T03:20:44.877449+00:00"
+   "ok": true,
+   "at": "2026-12-23T17:40:35.058566+00:00",
+   "last_ok": "2026-12-23T17:40:35.058566+00:00",
+   "fetched": 819,
+   "added": 140
   },
   "rss": {
    "ok": true,
-   "at": "2026-12-23T10:49:05.944909+00:00",
-   "last_ok": "2026-12-23T10:49:05.944909+00:00",
-   "fetched": 86,
-   "added": 21
+   "at": "2026-12-23T17:40:35.058566+00:00",
+   "last_ok": "2026-12-23T17:40:35.058566+00:00",
+   "fetched": 94,
+   "added": 30
   },
   "mastodon": {
    "ok": true,
-   "at": "2026-12-23T10:49:05.944909+00:00",
-   "last_ok": "2026-12-23T10:49:05.944909+00:00",
-   "fetched": 381,
-   "added": 3
+   "at": "2026-12-23T17:40:35.058566+00:00",
+   "last_ok": "2026-12-23T17:40:35.058566+00:00",
+   "fetched": 382,
+   "added": 6
   },
   "gdelt": {
    "ok": true,
-   "at": "2026-12-23T10:49:05.944909+00:00",
-   "last_ok": "2026-12-23T10:49:05.944909+00:00",
-   "fetched": 43,
-   "added": 35
+   "at": "2026-12-23T17:40:35.058566+00:00",
+   "last_ok": "2026-12-23T17:40:35.058566+00:00",
+   "fetched": 31,
+   "added": 19
   },
   "ai": {
-   "ok": true,
-   "analyzed": 44,
-   "pending": 0,
-   "at": "2026-12-23T10:49:05.944909+00:00",
-   "fetched": 44,
-   "added": 44,
-   "model": "gemini-3.5-flash-lite",
+   "ok": false,
+   "at": "2026-12-23T17:40:35.058566+00:00",
+   "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
    "last_ok": "2026-12-23T10:49:05.944909+00:00"
   },
   "moderation": {
    "ok": true,
-   "at": "2026-12-23T10:49:05.944909+00:00",
-   "last_ok": "2026-12-23T10:49:05.944909+00:00",
+   "at": "2026-12-23T17:40:35.058566+00:00",
+   "last_ok": "2026-12-23T17:40:35.058566+00:00",
    "fetched": 5,
    "added": 2,
    "pending": 0
   },
   "demosphere": {
    "ok": true,
-   "at": "2026-12-23T10:49:05.944909+00:00",
-   "last_ok": "2026-12-23T10:49:05.944909+00:00",
+   "at": "2026-12-23T17:40:35.058566+00:00",
+   "last_ok": "2026-12-23T17:40:35.058566+00:00",
    "fetched": 5,
    "added": 0
   },
   "mobilizon": {
    "ok": true,
-   "at": "2026-12-23T10:49:05.944909+00:00",
-   "last_ok": "2026-12-23T10:49:05.944909+00:00",
+   "at": "2026-12-23T17:40:35.058566+00:00",
+   "last_ok": "2026-12-23T17:40:35.058566+00:00",
    "fetched": 14,
    "added": 0
   },
   "bluesky": {
    "ok": true,
-   "at": "2026-12-23T10:49:05.944909+00:00",
-   "last_ok": "2026-12-23T10:49:05.944909+00:00",
-   "fetched": 266,
-   "added": 27
+   "at": "2026-12-23T17:40:35.058566+00:00",
+   "last_ok": "2026-12-23T17:40:35.058566+00:00",
+   "fetched": 262,
+   "added": 52
   }
  },
  "ai": {
   "day": "2026-12-23",
-  "calls_today": 16,
+  "calls_today": 37,
   "model": "gemini-3.5-flash-lite"
  },
  "moderation": {
@@ -82,5 +79,5 @@
    "5": "cancelled"
   }
  },
- "gnews_cursor": 120
+ "gnews_cursor": 40
 }
