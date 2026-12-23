@@ -3658,6 +3658,10 @@
 43.1312,
 5.93195
 ],
+"Préfecture|Toulouse": [
+43.59954,
+1.45
+],
 "Préfecture|Épinal": [
 48.17267,
 6.44896
@@ -5450,6 +5454,7 @@
 "devant la sous-préfecture|Vendôme": null,
 "devant la statue de Louise Michel|Paris": null,
 "devant le Sénat|Paris": null,
+"devant le commissariat|Angoulême": null,
 "devant le commissariat|Dijon": null,
 "devant le conseil départemental|Niort": null,
 "devant le conseil départemental|Toulouse": null,
