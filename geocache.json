@@ -188,6 +188,7 @@
 43.48753,
 -1.44885
 ],
+"Autoroute|Saint-Étienne": null,
 "Avenue Jean Médecin|Nice": [
 43.70174,
 7.26742
@@ -798,6 +799,10 @@
 "Chez Mon Oncle|Nantes": [
 47.21035,
 -1.56823
+],
+"Château de Saumur|Saumur": [
+47.25702,
+-0.07206
 ],
 "Château des Ducs|Chambéry": [
 45.56546,
@@ -4109,6 +4114,10 @@
 41.93981,
 8.74611
 ],
+"Tribunal|Lorient": [
+47.74682,
+-3.36756
+],
 "Trésor|Rennes": [
 48.11172,
 -1.68306
@@ -4556,6 +4565,10 @@
 "boulevard Léon-Blum|Brest": [
 48.40489,
 -4.48509
+],
+"boulevard Magenta|Paris": [
+48.87669,
+2.35567
 ],
 "boulevard Victor-Hugo|Lille": [
 50.62265,
@@ -5794,6 +5807,7 @@
 5.37526
 ],
 "halle d'Iraty|Biarritz": null,
+"hors de la Boucle|Besançon": null,
 "hotel de ville|Le Perreux-sur-Marne": null,
 "hyper-centre|Bourges": null,
 "hyper-centre|Caen": null,
@@ -7245,6 +7259,7 @@
 -1.54908
 ],
 "monument aux morts des frères Martel|La Roche-sur-Yon": null,
+"monument aux morts|Brest": null,
 "monument des 50 Otages|Nantes": null,
 "musée d'art contemporain|Vitry-sur-Seine": [
 48.79316,
@@ -7801,6 +7816,10 @@
 "place de Jaude|Clermont-Ferrand": [
 45.77641,
 3.08214
+],
+"place de La République|Orléans": [
+47.9012,
+1.90602
 ],
 "place de Milan|Lyon": [
 45.76201,
@@ -8671,6 +8690,10 @@
 -1.65156
 ],
 "rond-point Guéna|Périgueux": null,
+"rond-point Herman Melville|Brest": [
+48.38676,
+-4.47113
+],
 "rond-point Jeanne-Rose|Le Creusot": null,
 "rond-point Kennedy|Saint-Raphaël": [
 43.42429,
