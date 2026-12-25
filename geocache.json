@@ -2880,6 +2880,7 @@
 5.37414
 ],
 "On Air|Tours": null,
+"Op&e9;ra de Paris|Paris": null,
 "Opera de Paris|Paris": [
 48.87653,
 2.32524
@@ -3381,6 +3382,10 @@
 48.86087,
 2.3191
 ],
+"Place du Sébastopol|Lille": [
+50.6291,
+3.05839
+],
 "Place du Vigan|Albi": [
 43.9273,
 2.14781
@@ -3394,6 +3399,7 @@
 47.27269,
 -2.23166
 ],
+"Plan Cabannes|Montpellier": null,
 "Point de convergence|Strasbourg": [
 48.57807,
 7.75334
@@ -5078,6 +5084,10 @@
 "château d'Angers|Angers": [
 47.47007,
 -0.56007
+],
+"château de Saumur|Saumur": [
+47.25702,
+-0.07206
 ],
 "château de Versailles, Opéra de Paris, musée du Louvre|Paris": null,
 "château du Breuil|Mézidon Vallée d'Auge": null,
@@ -7581,6 +7591,7 @@
 45.74631,
 4.84199
 ],
+"place Jean-Macé|Paris": null,
 "place Jeanne Hachette|Beauvais": [
 49.43018,
 2.08291
@@ -8125,6 +8136,10 @@
 "place de la libération|Villefranche-sur-Saône": [
 45.98477,
 4.71697
+],
+"place de la mairie|Montpellier": [
+43.65667,
+3.96955
 ],
 "place de la nation|Sarcelles": [
 48.96144,
@@ -8789,6 +8804,10 @@
 "rue Dante|Paris": [
 48.85122,
 2.34658
+],
+"rue Gambetta|Reims": [
+49.25042,
+4.03579
 ],
 "rue Gambetta|Rennes": [
 48.111,
