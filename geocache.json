@@ -2658,6 +2658,10 @@
 -2.14797
 ],
 "Mairie|Saint-Pierre": null,
+"Mairie|Sète": [
+43.402,
+3.69577
+],
 "Mairie|Tarbes": [
 43.23332,
 0.0788
@@ -3610,6 +3614,10 @@
 45.76044,
 4.84332
 ],
+"Préfecture|Agen": [
+44.20035,
+0.61724
+],
 "Préfecture|Ajaccio": [
 41.91977,
 8.73688
@@ -3649,6 +3657,10 @@
 "Préfecture|Chambéry": [
 45.56454,
 5.91782
+],
+"Préfecture|Clermont": [
+49.37622,
+2.4146
 ],
 "Préfecture|Clermont-Ferrand": [
 45.77595,
