@@ -3540,6 +3540,10 @@
 43.4921,
 -1.3698
 ],
+"Port|Bordeaux": [
+44.83128,
+-0.57082
+],
 "Port|Dunkerque": [
 50.971,
 2.42695
@@ -3591,6 +3595,10 @@
 "Promenade d'Agde|Agde": [
 43.31405,
 3.47219
+],
+"Promenade des Anglais|Nice": [
+43.68599,
+7.23748
 ],
 "Près de 16 lycées|Paris": null,
 "Préfecture de Clermont-Ferrand, 18 Bd Desaix|Clermont-Ferrand": null,
@@ -4490,6 +4498,10 @@
 "avenue Janvier|Rennes": [
 48.10735,
 -1.67342
+],
+"avenue Jean Janvier|Rennes": [
+48.1064,
+-1.67313
 ],
 "avenue Jean Jaurès|Paris": [
 48.88906,
