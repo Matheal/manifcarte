@@ -3416,6 +3416,10 @@
 2.14781
 ],
 "Place du cirque et croisée des trams|Nantes": null,
+"Place du cirque|Nantes": [
+47.21773,
+-1.55748
+],
 "Place du foirail|Mende": [
 44.63363,
 3.47943
@@ -3622,6 +3626,10 @@
 41.91977,
 8.73688
 ],
+"Préfecture|Alençon": [
+48.43299,
+0.09143
+],
 "Préfecture|Angers": [
 47.4676,
 -0.55324
@@ -3689,6 +3697,10 @@
 "Préfecture|Nîmes": [
 43.86727,
 4.31597
+],
+"Préfecture|Orléans": [
+47.9002,
+1.91065
 ],
 "Préfecture|Pau": [
 43.29605,
@@ -5373,6 +5385,10 @@
 47.20671,
 -1.53304
 ],
+"consulat des États-Unis|Strasbourg": [
+48.58711,
+7.76148
+],
 "correspondance ligne 4 / ligne 3|Paris": null,
 "cour d'appel de Douai|Douai": [
 50.36663,
@@ -5439,6 +5455,7 @@
 "devant la DSDEN place Bonet|Alençon": null,
 "devant la Mairie|Nîmes": null,
 "devant la Mairie|Pantin": null,
+"devant la Préfecture|Vesoul": null,
 "devant la gare de Bayonne|Bayonne": null,
 "devant la gare|Annecy": null,
 "devant la gare|Charleville-Mézières": null,
@@ -5469,6 +5486,7 @@
 "devant la mairie|Douarnenez": null,
 "devant la mairie|Guéret": null,
 "devant la mairie|Jarny": null,
+"devant la mairie|Lannion": null,
 "devant la mairie|Laon": null,
 "devant la mairie|Les Ponts-de-Cé": null,
 "devant la mairie|Lille": null,
@@ -5950,6 +5968,10 @@
 "hôtel de région|Metz": [
 49.12461,
 6.17612
+],
+"hôtel de ville d'Amiens|Amiens": [
+49.89415,
+2.29539
 ],
 "hôtel de ville|Aix-en-Provence": [
 43.52983,
@@ -7494,6 +7516,10 @@
 48.58475,
 7.74906
 ],
+"place Caffe|Chambéry": [
+45.56372,
+5.91935
+],
 "place Camille Jullian|Bordeaux": [
 44.83893,
 -0.57233
@@ -8039,6 +8065,8 @@
 48.84837,
 2.39587
 ],
+"place de la Préfecture|Tulle": null,
+"place de la Préfectu|Tulle": null,
 "place de la Republique|Limoges": [
 45.83193,
 1.26019
