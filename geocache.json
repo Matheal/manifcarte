@@ -3727,6 +3727,10 @@
 43.29605,
 -0.36948
 ],
+"Préfecture|Perpignan": [
+42.69967,
+2.89331
+],
 "Préfecture|Poitiers": [
 46.58379,
 0.3372
@@ -4172,6 +4176,10 @@
 "Tribunal Administratif|Toulouse": [
 43.61216,
 1.45159
+],
+"Tribunal Judiciaire de Toulouse|Toulouse": [
+43.59374,
+1.44513
 ],
 "Tribunal administratif de Montreuil|Montreuil": [
 48.85583,
@@ -8410,6 +8418,10 @@
 "pont Joffre|Orléans": [
 47.8961,
 1.89554
+],
+"pont Médard|Quimper": [
+47.9963,
+-4.10601
 ],
 "pont autoroutier de Givors|Givors": null,
 "pont d'Austerlitz|Lyon": null,
