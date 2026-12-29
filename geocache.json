@@ -1125,6 +1125,7 @@
 -1.55026
 ],
 "Foire Teillouse|Redon": null,
+"Foire de la Colombette|Toulouse": null,
 "Foire gastronomique|Dijon": null,
 "Forum des Halles|Paris": [
 48.86216,
@@ -1153,6 +1154,10 @@
 "Gare Maritime|Nantes": [
 47.20559,
 -1.57307
+],
+"Gare Matabiau|Toulouse": [
+43.61155,
+1.45407
 ],
 "Gare Part-Dieu|Lyon": [
 45.76161,
@@ -2989,6 +2994,10 @@
 45.56862,
 5.91887
 ],
+"Palais de justice|Rouen": [
+49.44231,
+1.09183
+],
 "Palais de justice|Toulon": [
 43.1258,
 5.925
@@ -3610,6 +3619,10 @@
 ],
 "Près de 16 lycées|Paris": null,
 "Préfecture de Clermont-Ferrand, 18 Bd Desaix|Clermont-Ferrand": null,
+"Préfecture de Vendée|La Roche-sur-Yon": [
+46.66691,
+-1.42716
+],
 "Préfecture du Puy-de-Dôme|Clermont-Ferrand": [
 45.77595,
 3.08404
@@ -5436,6 +5449,7 @@
 "cours des 50-Otages|Nantes": null,
 "croisement boulevard de la République et avenue Jean Jaurès|Saint-Malo": null,
 "croisement des rues Pompidou et Rivoli|La Roche-sur-Yon": null,
+"datacenter OVHcloud|Gravelines": null,
 "datacenter OVH|Gravelines": null,
 "de Gaulle|Orléans": [
 47.90106,
@@ -5524,6 +5538,7 @@
 "devant la préfecture de Maine-et-Loire|Angers": null,
 "devant la préfecture de Toulon|Toulon": null,
 "devant la préfecture de Vendée|La Roche-sur-Yon": null,
+"devant la préfecture de l'Orne|Alençon": null,
 "devant la préfecture|Ajaccio": null,
 "devant la préfecture|Angers": null,
 "devant la préfecture|Belfort": null,
@@ -5854,6 +5869,10 @@
 "gare|Tours": [
 47.38982,
 0.69438
+],
+"gendarmerie de Villeneuve-sur-Lot|Villeneuve-sur-Lot": [
+44.52913,
+0.76788
 ],
 "gendarmerie|Angers": [
 47.53552,
@@ -8262,6 +8281,10 @@
 45.76749,
 4.83349
 ],
+"place des merisiers|Trappes": [
+48.77642,
+1.9856
+],
 "place du 11-Novembre|Laval": [
 48.07102,
 -0.7725
@@ -8434,6 +8457,10 @@
 48.57177,
 7.793
 ],
+"porte Saint-Lazare|Avignon": [
+43.95128,
+4.81929
+],
 "porte d'Aix|Marseille": [
 43.30185,
 5.37475
@@ -8526,6 +8553,7 @@
 48.69325,
 6.18466
 ],
+"préfecture de l'Orne|Alençon": null,
 "préfecture de la Sarthe|Le Mans": [
 48.00194,
 0.19979
@@ -8906,6 +8934,10 @@
 "rue Grenette|Lyon": [
 45.76342,
 4.83501
+],
+"rue Jaurès|Brest": [
+48.39575,
+-4.4776
 ],
 "rue Jean Jaurès|Brest": [
 48.39861,
