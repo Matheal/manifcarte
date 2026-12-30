@@ -426,6 +426,10 @@
 48.14297,
 -1.68662
 ],
+"CHU Lapeyronie|Montpellier": [
+43.62992,
+3.85227
+],
 "CHU d'Amiens|Amiens": [
 49.90747,
 2.29354
@@ -4198,6 +4202,7 @@
 4.84791
 ],
 "Tribunal judiciaire de Paris|Paris": null,
+"Tribunal judiciaire de Strasbourg|Strasbourg": null,
 "Tribunal judiciaire|Bobigny": [
 48.9094,
 2.45007
@@ -4688,6 +4693,7 @@
 47.46804,
 -0.557
 ],
+"boulevards de ceinture|Toulon": null,
 "boulevard|Rennes": [
 48.10395,
 -1.66932
@@ -5574,7 +5580,9 @@
 "devant la préfecture|Sarcelles": null,
 "devant la préfecture|Strasbourg": null,
 "devant la préfecture|Toulon": null,
+"devant la préfecture|Vesoul": null,
 "devant la préfecture|Épinal": null,
+"devant la sous-préfecture|Lens": null,
 "devant la sous-préfecture|Val de Briey": null,
 "devant la sous-préfecture|Valenciennes": null,
 "devant la sous-préfecture|Vendôme": null,
@@ -8502,6 +8510,10 @@
 2.41379
 ],
 "porte de Charenton|Charenton-le-Pont": null,
+"porte de Charenton|Paris": [
+48.83306,
+2.40119
+],
 "porte de Clichy|Clichy": [
 48.89447,
 2.31343
@@ -8514,6 +8526,10 @@
 "porte de Vincennes|Vincennes": [
 48.84734,
 2.40809
+],
+"porte de la Madeleine|Poitiers": [
+46.57378,
+0.3292
 ],
 "port|Fort-de-France": [
 14.59596,
