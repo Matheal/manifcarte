@@ -5444,6 +5444,7 @@
 47.20671,
 -1.53304
 ],
+"consulat américain|Strasbourg": null,
 "consulat des États-Unis|Strasbourg": [
 48.58711,
 7.76148
@@ -5591,6 +5592,7 @@
 "devant la préfecture de Toulon|Toulon": null,
 "devant la préfecture de Vendée|La Roche-sur-Yon": null,
 "devant la préfecture de l'Orne|Alençon": null,
+"devant la préfecture|Agen": null,
 "devant la préfecture|Ajaccio": null,
 "devant la préfecture|Angers": null,
 "devant la préfecture|Belfort": null,
@@ -5602,6 +5604,8 @@
 "devant la préfecture|Lyon": null,
 "devant la préfecture|Montpellier": null,
 "devant la préfecture|Nantes": null,
+"devant la préfecture|Niort": null,
+"devant la préfecture|Nîmes": null,
 "devant la préfecture|Orléans": null,
 "devant la préfecture|Quimper": null,
 "devant la préfecture|Saint-Lô": null,
@@ -6187,6 +6191,10 @@
 "la Plaine|Marseille": [
 43.29509,
 5.38656
+],
+"la Poterne|Grenoble": [
+45.17366,
+5.75139
 ],
 "la Rotonde|Aix-en-Provence": [
 43.52629,
@@ -8125,6 +8133,10 @@
 46.49746,
 -1.78327
 ],
+"place de la Liberté|Villefranche-de-Rouergue": [
+44.35383,
+2.03849
+],
 "place de la Libération|Auch": [
 43.64689,
 0.58376
@@ -8691,6 +8703,10 @@
 "préfecture|La Roche-sur-Yon": [
 46.66805,
 -1.42533
+],
+"préfecture|Le Mans": [
+48.00099,
+0.19742
 ],
 "préfecture|Limoges": [
 45.83289,
