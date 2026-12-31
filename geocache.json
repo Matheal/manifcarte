@@ -4001,6 +4001,10 @@
 48.49176,
 -2.74895
 ],
+"Samu|Angers": [
+47.48049,
+-0.55947
+],
 "Samu|Saint-Brieuc": [
 48.49176,
 -2.74895
@@ -5595,6 +5599,7 @@
 "devant la préfecture|Agen": null,
 "devant la préfecture|Ajaccio": null,
 "devant la préfecture|Angers": null,
+"devant la préfecture|Bastia": null,
 "devant la préfecture|Belfort": null,
 "devant la préfecture|Blois": null,
 "devant la préfecture|Bordeaux": null,
