@@ -1128,6 +1128,10 @@
 46.69931,
 -1.43091
 ],
+"Foch|Lyon": [
+45.76874,
+4.8444
+],
 "Foch|Nantes": [
 47.21932,
 -1.55026
@@ -1378,6 +1382,10 @@
 45.74347,
 4.88262
 ],
+"Hôpital Lapeyronie|Montpellier": [
+43.63169,
+3.85265
+],
 "Hôpital Mémorial de Saint-Lô|Saint-Lô": null,
 "Hôpital Rangueil|Toulouse": [
 43.56029,
@@ -1402,6 +1410,10 @@
 "Hôpital d'Albi|Albi": [
 43.88433,
 2.03504
+],
+"Hôpital de Bourges|Bourges": [
+47.08389,
+2.43647
 ],
 "Hôpital de Martigues|Martigues": [
 43.41272,
@@ -5483,13 +5495,19 @@
 "cours des 50-Otages|Nantes": null,
 "croisement boulevard de la République et avenue Jean Jaurès|Saint-Malo": null,
 "croisement des rues Pompidou et Rivoli|La Roche-sur-Yon": null,
+"cœur de ville|Montpellier": [
+43.6595,
+3.91376
+],
 "datacenter OVHcloud|Gravelines": null,
 "datacenter OVH|Gravelines": null,
+"datacenter de Gravelines|Gravelines": null,
 "de Gaulle|Orléans": [
 47.90106,
 1.90284
 ],
 "decheteries de Tourlaville et d'Octeville|Cherbourg-en-Cotentin": null,
+"derri&egrave;re le Capitole|Toulouse": null,
 "derrière la préfecture|Metz": null,
 "devant Barthou|Pau": null,
 "devant des mairies|Saint-Brieuc": null,
@@ -5580,9 +5598,11 @@
 "devant la préfecture|Bordeaux": null,
 "devant la préfecture|Bourg-en-Bresse": null,
 "devant la préfecture|Charleville-Mézières": null,
+"devant la préfecture|Châlons-en-Champagne": null,
 "devant la préfecture|Lyon": null,
 "devant la préfecture|Montpellier": null,
 "devant la préfecture|Nantes": null,
+"devant la préfecture|Orléans": null,
 "devant la préfecture|Quimper": null,
 "devant la préfecture|Saint-Lô": null,
 "devant la préfecture|Sarcelles": null,
@@ -5600,6 +5620,7 @@
 "devant le commissariat|Dijon": null,
 "devant le conseil départemental|Niort": null,
 "devant le conseil départemental|Toulouse": null,
+"devant le consulat général des États-Unis|Strasbourg": null,
 "devant le lycée|Saint-Denis": null,
 "devant le rectorat, 75 rue St Roch|Toulouse": null,
 "devant le tribunal|Foix": null,
@@ -5627,6 +5648,10 @@
 "du cinéma REX au pont Michel|Paris": null,
 "déchèteries|Cherbourg-en-Cotentin": null,
 "dépôt TotalEnergies de Vern-sur-Seiche|Vern-sur-Seiche": null,
+"dépôt de Vern|Vern-sur-Seiche": [
+48.07517,
+-1.62623
+],
 "dépôt de bus des Lilas|Les Lilas": null,
 "dépôt de bus|Vitry-sur-Seine": null,
 "dépôt de la RATP|Les Lilas": null,
@@ -5644,6 +5669,7 @@
 "entre 50 Otages et Gare de Pt Rousseau|Nantes": null,
 "entre République et Nation|Paris": null,
 "entre République et Wazemmes|Lille": null,
+"entre la gare et l'anneau de vitesse|Grenoble": null,
 "entre la place Garibaldi et la place Masséna|Nice": null,
 "entre la place Jean-Jaurès et la Manufacture des Tabacs|Montpellier": null,
 "entre le Mémorial et le siège du Medef|Caen": null,
@@ -8650,6 +8676,10 @@
 47.23371,
 6.023
 ],
+"préfecture|Clermont-Ferrand": [
+45.77595,
+3.08404
+],
 "préfecture|Dax": [
 43.70329,
 -1.05636
@@ -9201,6 +9231,10 @@
 "sous-préfecture|Pontarlier": [
 46.90366,
 6.35395
+],
+"sous-préfecture|Pontivy": [
+48.0645,
+-2.9674
 ],
 "sous-préfecture|Roanne": [
 46.03549,
