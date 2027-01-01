@@ -6148,6 +6148,7 @@
 ],
 "hôtel l'Imperator|Nîmes": null,
 "hôtels de ville|Vannes": null,
+"incinérateurs de déchets|Paris": null,
 "inspection académique|Rennes": [
 48.11046,
 -1.67217
@@ -9151,6 +9152,10 @@
 "rue de la Gare|Niort": [
 46.32008,
 -0.45691
+],
+"rue de la Loge|Montpellier": [
+43.60952,
+3.87811
 ],
 "rue de la République|Marseille": [
 43.29845,
